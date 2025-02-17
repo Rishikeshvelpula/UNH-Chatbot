@@ -1,152 +1,142 @@
 [
     {
-        "question": "Who is the Faculty Internship Coordinator for UNH Manchester Computing Internship?",
-        "answer": "Karen Jin",
-        "source": "chatbot-doc.pdf"
+        "question": "What are the two options for completing the M.S in Information Technology?",
+        "answer": "The program has two options: the Professional Option (33 credits) and the Thesis Option (30 credits).",
+        "source": "CIM-updated.pdf"
     },
     {
-        "question": "What are the required internship courses for computing major students at UNH Manchester?",
-        "answer": "For undergraduate students: COMP690 Internship Experience. For graduate students: COMP890: Internship and Career Planning, COMP891: Internship Practice, COMP892: Applied Research Internship, COMP893: Team Project Internship.",
-        "source": "chatbot-doc.pdf"
+        "question": "How many credits are needed for the Thesis Option?",
+        "answer": "You need 30 credits: 24 from coursework and 6 from a master's thesis.",
+        "source": "CIM-updated.pdf"
     },
     {
-        "question": "Where is the CaPS office located?",
-        "answer": "Rm139, Pandora Mill building",
-        "source": "chatbot-doc.pdf"
+        "question": "How many credits are needed for the Professional Option?",
+        "answer": "You need 33 credits: 27 from coursework and 6 from a project or internship.",
+        "source": "CIM-updated.pdf"
     },
     {
-        "question": "What is the email address for the CaPS office at UNH Manchester?",
-        "answer": "unhm.career@unh.edu",
-        "source": "chatbot-doc.pdf"
+        "question": "Which course student enroll with in their first nine credits in the program?",
+        "answer": "Students are required to enroll in COMP 801 Integrated Computing Practice within their first nine credits in the program.",
+        "source": "CIM-updated.pdf"
     },
     {
-        "question": "What is the website for the Office of International Students and Scholars (OISS) at UNH Manchester?",
-        "answer": "https://www.unh.edu/global/international-students-scholars",
-        "source": "chatbot-doc.pdf"
+        "question": "What are the elective courses?",
+        "answer": "Elective courses can be in various disciplines, including computing (COMP), computer science (CS), business and administration (ADMN), analytics and data science (DATA), and more.",
+        "source": "CIM-updated.pdf"
     },
     {
-        "question": "What is the course COMP890: Internship and Career Planning for graduate students?",
-        "answer": "It is a 1 credit course that helps students plan for the internship search process.",
-        "source": "chatbot-doc.pdf"
+        "question": "For the Professional Option, what different courses can students take?",
+        "answer": "For the Professional Option, students can take: COMP 820 Database Systems and Technologies or COMP 821 Big Data for Data Engineers, COMP 835 Secure Networking Technologies or COMP 851 System Integration and Architecture, COMP 840 Machine Learning Applications and Tools or COMP 841 Practical Artificial Intelligence, COMP 805 Full Stack Development or COMP 830 Software Development, COMP 815 Information Security or COMP 885 Applied Cryptography.",
+        "source": "CIM-updated.pdf"
     },
     {
-        "question": "What is the course COMP891: Internship Practice for graduate students?",
-        "answer": "It is a variable credit 1-3 crs course that students take when they have an external internship.",
-        "source": "chatbot-doc.pdf"
+        "question": "How many credits do students need to complete for the Professional Option?",
+        "answer": "Students need to complete 33 credits for the Professional Option.",
+        "source": "CIM-updated.pdf"
     },
     {
-        "question": "What is the course COMP892: Applied Research Internship for graduate students?",
-        "answer": "It is a variable credit 1-3 crs course for students who are currently working full time or part time in the tech fields.",
-        "source": "chatbot-doc.pdf"
+        "question": "What is the course ID for the Thesis Option?",
+        "answer": "The course ID for the Thesis Option is COMP 899 (Master's Thesis).",
+        "source": "CIM-updated.pdf"
     },
     {
         "question": "What is the course COMP893: Team Project Internship for graduate students?",
         "answer": "It is for students who are in their last semester of study and need to fulfill the internship requirements.",
-        "source": "chatbot-doc.pdf"
+        "source": "CIM-updated.pdf"
     },
     {
-        "question": "How can students register for internship courses at UNH Manchester?",
-        "answer": "Students can register for internship courses through the UNH Manchester course registration system.",
-        "source": "chatbot-doc.pdf"
+        "question": "What is COMP 815 about?",
+        "answer": "COMP 815 focuses on Information Security, teaching how to secure information systems.",
+        "source": "CIM-updated.pdf"
     },
     {
-        "question": "What is the name of the course?",
-        "answer": "COMP 893 Team Project Internship",
-        "source": "Comp893.pdf"
+        "question": "What is COMP 885 about?",
+        "answer": "COMP 885 is about Applied Cryptography, covering techniques for encrypting and securing data.",
+        "source": "CIM-updated.pdf"
     },
     {
-        "question": "Who is the instructor for the course?",
-        "answer": "Karen Jin, Associate Professor, Department of Applied Engineering and Sciences",
-        "source": "Comp893.pdf"
+        "question": "Which course should students take first in the program?",
+        "answer": "Students are required to take COMP 801 within their first nine credits.",
+        "source": "CIM-updated.pdf"
     },
     {
-        "question": "Where is the course located?",
-        "answer": "Rm P142",
-        "source": "Comp893.pdf"
+        "question": "What are the project and internship options for the Professional Option?",
+        "answer": "Students must complete 6 credits from COMP 891 (Internship), COMP 893 (Team Project Internship), or COMP 898 (Master’s Project).",
+        "source": "CIM-updated.pdf"
     },
     {
-        "question": "What are the office hours for the instructor?",
-        "answer": "Monday 1-4pm and Friday 9-noon. Available in person or over Zoom. Email to make appointments.",
-        "source": "Comp893.pdf"
+        "question": "What is the Culminating Experience for the Thesis Option?",
+        "answer": "Students must complete a 6-credit COMP 899 Master’s Thesis.",
+        "source": "CIM-updated.pdf"
     },
     {
-        "question": "What is the course description?",
-        "answer": "The internship course provides experiential learning experience through placement in team projects.",
-        "source": "Comp893.pdf"
+        "question": "Can students take electives from other disciplines?",
+        "answer": "Yes, electives can be from computing, computer science, business, analytics, and more.",
+        "source": "CIM-updated.pdf"
     },
     {
-        "question": "What are the student learning outcomes for the course?",
-        "answer": "Analyzing complex computing problems, designing and implementing computing solutions, effective communication, functioning in a team, and identifying user needs.",
-        "source": "Comp893.pdf"
+        "question": "What are the AI and intelligent systems courses?",
+        "answer": "Students choose between COMP 840 (Machine Learning Applications) or COMP 841 (Practical AI).",
+        "source": "CIM-updated.pdf"
     },
     {
-        "question": "What is the tentative course schedule for Week 1?",
-        "answer": "Class Introduction, Development Team (DT) Setup, Intro to Project Management, Intro to Scrum workflow, and Project Goal.",
-        "source": "Comp893.pdf"
+        "question": "What are the software development courses?",
+        "answer": "Students choose between COMP 805 (Full Stack Development) or COMP 830 (Software Development).",
+        "source": "CIM-updated.pdf"
     },
     {
-        "question": "What is the tentative course schedule for Week 2?",
-        "answer": "Project Kickoff, Environment Setup: Jira, Create Project backlog, Create user stories, tasks and bugs, and Integration w/ Source code control, team communication.",
-        "source": "Comp893.pdf"
+        "question": "What is the total number of credits required for the Thesis Option?",
+        "answer": "The Thesis Option requires 30 credits in total.",
+        "source": "CIM-updated.pdf"
     },
     {
-        "question": "What is the Zoom link for the instructor?",
-        "answer": "https://unh.zoom.us/j/4858446046",
-        "source": "Comp893.pdf"
+        "question": "What is COMP 801 about?",
+        "answer": "COMP 801 is about Integrated Computing Practice, and it's a required course in the program.",
+        "source": "CIM-updated.pdf"
     },
     {
-        "question": "When is the course term for COMP 893 Team Project Internship?",
-        "answer": "Fall 2024",
-        "source": "Comp893.pdf"
+        "question": "Which course should students take first in the program?",
+        "answer": "Students are required to take COMP 801 within their first nine credits.",
+        "source": "CIM-updated.pdf"
     },
     {
-        "question": "What is the name of the internship course?",
-        "answer": "COMP690 Internship Experience",
-        "source": "Comp693.pdf"
+        "question": "What is the focus of COMP 820?",
+        "answer": "COMP 820 is about Database Systems and Technologies, focusing on managing databases.",
+        "source": "CIM-updated.pdf"
     },
     {
-        "question": "How many credits does the internship course offer?",
-        "answer": "4",
-        "source": "Comp693.pdf"
+        "question": "What is COMP 821 about?",
+        "answer": "COMP 821 covers Big Data for Data Engineers, focusing on working with large data sets.",
+        "source": "CIM-updated.pdf"
     },
     {
-        "question": "Who is the instructor for the course?",
-        "answer": "Karen Jin, Associate Professor, Department of Applied Engineering and Sciences",
-        "source": "Comp693.pdf"
+        "question": "What is COMP 835 about?",
+        "answer": "COMP 835 focuses on Secure Networking Technologies, which are used to protect networks.",
+        "source": "CIM-updated.pdf"
     },
     {
-        "question": "Where is the location of the course?",
-        "answer": "Rm P142",
-        "source": "Comp693.pdf"
+        "question": "What is COMP 851 about?",
+        "answer": "COMP 851 is about System Integration and Architecture, covering how systems are designed and integrated.",
+        "source": "CIM-updated.pdf"
     },
     {
-        "question": "What is the Zoom link for the instructor's office hours?",
-        "answer": "https://unh.zoom.us/j/4858446046",
-        "source": "Comp693.pdf"
+        "question": "What is COMP 840 about?",
+        "answer": "COMP 840 covers Machine Learning Applications and Tools, teaching students about AI tools.",
+        "source": "CIM-updated.pdf"
     },
     {
-        "question": "What are the office hours for the instructor?",
-        "answer": "Monday 1-4pm and Friday 9-noon",
-        "source": "Comp693.pdf"
+        "question": "What is COMP 841 about?",
+        "answer": "COMP 841 is about Practical Artificial Intelligence, covering real-world AI applications.",
+        "source": "CIM-updated.pdf"
     },
     {
-        "question": "What is the main focus of the internship course?",
-        "answer": "To provide experiential learning experience through placement in team projects",
-        "source": "Comp693.pdf"
+        "question": "What is the focus of COMP 805?",
+        "answer": "COMP 805 is about Full Stack Development, which covers building both front-end and back-end software.",
+        "source": "CIM-updated.pdf"
     },
     {
-        "question": "What are the student learning outcomes for the course?",
-        "answer": "Analyzing complex computing problems, designing and implementing computing solutions, effective communication, functioning in a team, and identifying user needs",
-        "source": "Comp693.pdf"
-    },
-    {
-        "question": "What is covered in Week 1 of the tentative course schedule?",
-        "answer": "Class Introduction, Development Team (DT) Setup, Intro to Project Management, Intro to Scrum workflow, Project Goal",
-        "source": "Comp693.pdf"
-    },
-    {
-        "question": "What is covered in Week 2 of the tentative course schedule?",
-        "answer": "Project Kickoff, Environment Setup: Jira, Create Project backlog, Create user stories, tasks and bugs, Integration w/ Source code control, team communication",
-        "source": "Comp693.pdf"
+        "question": "What is COMP 830 about?",
+        "answer": "COMP 830 focuses on Software Development, covering techniques for building software applications.",
+        "source": "CIM-updated.pdf"
     }
 ]
