@@ -1,0 +1,20 @@
+[
+    {
+        "user_question": "Who is the professor",
+        "bot_response": "Professor Karen Jin is the Faculty Internship Coordinator for the computing internship courses at UNH. If you need any assistance or have further questions regarding the internship courses, she would be the right person to contact.",
+        "timestamp": "2025-02-16T15:36:40.165930",
+        "question_hash": "b3cf042a300e9d0d7cc57eda30d9ffb4"
+    },
+    {
+        "user_question": "What are the Required Core Courses for M.S. Cybersecurity Engineering",
+        "bot_response": "The required core courses for the M.S. in Cybersecurity Engineering at UNH are as follows:\n\n- **COMP 801 Integrated Computing Practice 1** (3 credits)\n- **COMP 815 Information Security** (3 credits)\n- **COMP 835 Secure Networking Technologies** (3 credits)\n- **COMP 855 Digital Forensics** (3 credits)\n- **COMP 865 Secure Software Principles** (3 credits)\n- **COMP 885 Applied Cryptography** (3 credits)\n\nAdditionally, you'll need to select one policy course from the following options:\n- **CPRM 810 Foundations of Cybersecurity Policy** (3 credits)\n- **CPRM 830 Security Measures I** (3 credits)\n- **CPRM 850 Security Measures II** (3 credits)\n- **CPRM 870 Cybersecurity Risk Management** (3 credits)\n- **CPRM 880 Cybersecurity Metrics and Evaluation** (3 credits)\n\nThese courses are designed to provide a comprehensive foundation in cybersecurity principles and practices. If you have any more questions or need guidance on how these courses integrate with your internship options, feel free to ask!",
+        "timestamp": "2025-02-16T15:37:46.884367",
+        "question_hash": "c6717c7f1ac637f4b662770f05328f38"
+    },
+    {
+        "user_question": "how many credits is required for M.S IT major",
+        "bot_response": "For the M.S. in Information Technology at UNH, the credit requirements vary depending on the completion option chosen:\n\n- **Professional Option**: Requires 27 credits of coursework and 6 credits of a Culminating Experience, which can include a Master\u2019s Project and/or an Internship, totaling 33 credits.\n- **Thesis Option**: Involves 24 credits of coursework and 6 credits of a Culminating Experience with a Master's Thesis, totaling 30 credits.\n\nIf you're considering integrating an internship as part of your Culminating Experience under the Professional Option, you might look into courses like COMP 891 (Internship Experience) or COMP 893 (Team Project Internship), each offering 3 credits. Let me know if you need more details on these courses or any other aspect of your program!",
+        "timestamp": "2025-02-16T15:38:33.994705",
+        "question_hash": "cce7e674268410bb5f83e6a66a85372e"
+    }
+]
