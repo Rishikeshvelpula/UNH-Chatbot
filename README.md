@@ -24,7 +24,7 @@ This chatbot is designed to assist students at the University of New Hampshire (
      ```
    - **On Windows**:
      ```bash
-     venv\Scripts\activate
+     source venv\Scripts\activate
 4. Install dependencies:  
    Update pip before installing dependencies:
    ```bash
@@ -58,4 +58,4 @@ This chatbot is designed to assist students at the University of New Hampshire (
 4. Open your browser and navigate to:
    ```bash
    http://127.0.0.1:80/
-5. Ask internship-related questions, e.g., "What are the requirements for M.S. Cybersecurity Engineering?"
+5. Ask CIM-related questions, e.g., "What are the requirements for M.S. Cybersecurity Engineering?"
