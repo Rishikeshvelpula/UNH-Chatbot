@@ -11,10 +11,10 @@ from sklearn.metrics.pairwise import cosine_similarity
 import numpy as np
 
 # Define paths and parameters
-pdf_directory = '/Users/bubby/TeamGulliver/data'
+pdf_directory = '/Spring2025-Team-Velocity/data'
 persist_directory = 'automated_testing_db'
 test_data_file = 'test_data.json'
-openai_api_key = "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"  # Replace with your OpenAI API key
+openai_api_key = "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"  # Replace with your OpenAI API key
 
 # Function to extract texts and tables from multiple PDFs
 def extract_texts_from_multiple_pdfs(pdf_directory):
