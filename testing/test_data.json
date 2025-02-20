@@ -10,6 +10,12 @@
         "source": "CIM-updated.pdf"
     },
     {
+        "question": "What is the difference between the Professional Option and the Thesis Option?",
+        "answer": "The Professional Option requires 33 credits, including 27 credits of coursework and 6 credits of a culminating experience (project or internship). The Thesis Option requires 30 credits, including 24 credits of coursework and 6 credits for a master's thesis.",
+        "source": "CIM-updated.pdf"
+    },
+
+    {
         "question": "How many credits are needed for the Professional Option?",
         "answer": "You need 33 credits: 27 from coursework and 6 from a project or internship.",
         "source": "CIM-updated.pdf"
@@ -137,6 +143,71 @@
     {
         "question": "What is COMP 830 about?",
         "answer": "COMP 830 focuses on Software Development, covering techniques for building software applications.",
+        "source": "CIM-updated.pdf"
+    },
+    {
+        "question": "What are the available options for the Culminating Experience in the Professional Option?",
+        "answer": "Students must complete two different courses from COMP 891 (Internship Experience), COMP 893 (Team Project Internship), or COMP 898 (Master’s Project), totaling 6 credits.",
+        "source": "CIM-updated.pdf"
+    },
+    {
+        "question": "What are the main course categories in the M.S. in Information Technology program?",
+        "answer": "The main course categories are: Data, Operations, Intelligent Systems, Development, and Security.",
+        "source": "CIM-updated.pdf"
+    },
+    {
+        "question": "What are the security base related courses options?",
+        "answer": "Students can choose between COMP 815 (Information Security) and COMP 885 (Applied Cryptography) for security coursework.",
+        "source": "CIM-updated.pdf"
+    },
+    {
+        "question": "What are the network related course options?",
+        "answer": "Students can choose between COMP 835 (Secure Networking Technologies) and COMP 851 (System Integration and Architecture) for network related coursework.",
+        "source": "CIM-updated.pdf"
+    },
+    {
+        "question": "What are the courses focus on database and data technologies?",
+        "answer": "Students can choose between COMP 820 (Database Systems and Technologies) and COMP 821 (Big Data for Data Engineers).",
+        "source": "CIM-updated.pdf"
+    },
+    {
+        "question": "What are the possible courses to fulfill the 6-credit Culminating Experience in the Professional Option?",
+        "answer": "Students can choose from COMP 891 (Internship Experience), COMP 893 (Team Project Internship), or COMP 898 (Master’s Project).",
+        "source": "CIM-updated.pdf"
+    },
+    {
+        "question": "Can students switch between the Professional and Thesis options?",
+        "answer": "The catalog does not explicitly state whether students can switch between options. It is best to consult with an academic advisor.",
+        "source": "CIM-updated.pdf"
+    },
+    {
+        "question": "Which culminating experience is required for the Thesis Option?",
+        "answer": "Students in the Thesis Option must complete COMP 899 (Master’s Thesis) for 6 credits.",
+        "source": "CIM-updated.pdf"
+    },
+    {
+        "question": "Which courses focus on system architecture and integration?",
+        "answer": "Students can choose between COMP 835 (Secure Networking Technologies) and COMP 851 (System Integration and Architecture).",
+        "source": "CIM-updated.pdf"
+    },
+    {
+        "question": "How many elective credits do students need for the Thesis Option?",
+        "answer": "Students in the Thesis Option must complete 6 credits of elective coursework.",
+        "source": "CIM-updated.pdf"
+    },
+    {
+        "question": "What is the total number of core courses a student must take in the program?",
+        "answer": "Students must take five core courses, each covering different domains like data, operations, intelligent systems, development, and security.",
+        "source": "CIM-updated.pdf"
+    },
+    {
+        "question": "Can students in the Thesis Option take an internship for credit?",
+        "answer": "No, students in the Thesis Option must complete a master's thesis (COMP 899) instead of an internship.",
+        "source": "CIM-updated.pdf"
+    },
+    {
+        "question": "What types of projects are included in COMP 898 Master’s Project?",
+        "answer": "COMP 898 involves real-world IT projects that integrate knowledge from coursework and can be completed individually or as part of a team.",
         "source": "CIM-updated.pdf"
     }
 ]
