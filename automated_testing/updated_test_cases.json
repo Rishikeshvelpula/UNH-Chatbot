@@ -1,293 +1,410 @@
 [
-    {
-      "question": "What is the duration of the M.S. IT program?",
-      "expected_answer": "The M.S. IT program typically takes two years to complete if pursued full-time.",
+  {
+      "question": "What are the two options for completing the M.S in Information Technology?",
+      "expected_answer": "The program has two options: the Professional Option (33 credits) and the Thesis Option (30 credits).",
       "retrieval_context": [
-        "The program duration is typically two years for full-time students."
+          "The M.S. in Information Technology program has two options for completion:",
+          "Professional Option: 27 credits coursework and 6 credits of Culminating Experience with Master\u2019s Project and/or Internship (total of 33 credits).",
+          "Thesis Option: 24 credits coursework and 6 credits of Culminating Experience with Master's Thesis (total of 30 credits)."
       ],
-      "actual_answer": "The M.S. IT program generally lasts for two years if you are a full-time student.",
-      "relevancy_reason": "The answer addresses the question about the duration of the M.S. IT program.",
-      "faithfulness_reason": "The answer is consistent with the provided context from the catalog."
-    },
-    {
-      "question": "What is the minimum GPA requirement for the M.S. IT program?",
-      "expected_answer": "A minimum GPA of 3.0 is required for admission to the M.S. IT program.",
+      "actual_answer": "The M.S. in Information Technology at UNH offers two completion options:\n\n1. **Professional Option**: This requires 27 credits of coursework and 6 credits of a Culminating Experience, which can include a Master\u2019s Project and/or an Internship, totaling 33 credits. Relevant courses for the internship component include COMP 891 (Internship Experience) and COMP 893 (Team Project Internship).\n\n2. **Thesis Option**: This involves 24 credits of coursework and 6 credits of a Culminating Experience with a Master's Thesis, totaling 30 credits, under course COMP 899 (Master\u2019s Thesis).\n\nBoth options are designed to provide practical and theoretical knowledge, with flexibility to focus on projects or real-world experience through internships. If you need more details on how to proceed with either option, feel free to ask!",
+      "relevancy_reason": "The score is 1.00 because the output accurately and completely addressed the question asked, providing the two options for completing the M.S in Information Technology without any irrelevant information.",
+      "faithfulness_reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context. Great job!"
+  },
+  {
+      "question": "How many credits are needed for the Thesis Option?",
+      "expected_answer": "You need 30 credits: 24 from coursework and 6 from a master's thesis.",
       "retrieval_context": [
-        "Admission requires a minimum GPA of 3.0."
+          "Thesis Option: 24 credits coursework and 6 credits of Culminating Experience with Master's Thesis (total of 30 credits)."
       ],
-      "actual_answer": "You need at least a 3.0 GPA to be eligible for admission to the M.S. IT program.",
-      "relevancy_reason": "This answer is directly related to the GPA requirement.",
-      "faithfulness_reason": "The answer is true to the retrieval context."
-    },
-    {
-        "question": "What types of specializations are available in the M.S. IT program?",
-        "expected_answer": "The M.S. IT program offers specializations in areas like Data Science, Cybersecurity, Software Development, and IT Management.",
-        "retrieval_context": [
-          "Specializations available include Data Science, Cybersecurity, Software Development, and IT Management."
-        ],
-        "actual_answer": "Specializations in the M.S. IT program include Data Science, Cybersecurity, Software Development, and IT Management.",
-        "relevancy_reason": "The answer accurately lists the available specializations.",
-        "faithfulness_reason": "The answer is consistent with the catalog information."
-    },
-    {
-        "question": "How do I apply for the M.S. IT program?",
-        "expected_answer": "To apply, you need to submit an online application, official transcripts, letters of recommendation, a statement of purpose, and your resume.",
-        "retrieval_context": [
-          "The application process includes submitting an online application, transcripts, recommendation letters, statement of purpose, and resume."
-        ],
-        "actual_answer": "To apply for the M.S. IT program, submit an online application along with your official transcripts, letters of recommendation, statement of purpose, and resume.",
-        "relevancy_reason": "The answer gives the correct steps to apply for the program.",
-        "faithfulness_reason": "The response matches the catalog's admission process details."
-    },
-    {
-        "question": "Are there any group projects in the M.S. IT program?",
-        "expected_answer": "Yes, the M.S. IT program includes group projects that allow students to collaborate on real-world problems and develop teamwork skills.",
-        "retrieval_context": [
-          "Group projects are part of the curriculum to help students develop collaboration and problem-solving skills."
-        ],
-        "actual_answer": "The M.S. IT program includes group projects that provide opportunities for students to work together on real-world problems and develop teamwork skills.",
-        "relevancy_reason": "The answer addresses the inclusion of group projects in the program.",
-        "faithfulness_reason": "The response aligns with the catalog's information on group projects."
-    },
-    {
-        "question": "What is the format for the M.S. IT program's final exam?",
-        "expected_answer": "The final exam format typically includes a mix of multiple-choice, short-answer questions, and practical assessments related to the coursework.",
-        "retrieval_context": [
-          "The final exam includes multiple-choice, short-answer questions, and practical assessments."
-        ],
-        "actual_answer": "The final exam for the M.S. IT program generally consists of multiple-choice questions, short-answer questions, and practical assessments based on the coursework.",
-        "relevancy_reason": "The answer gives the correct details about the final exam format.",
-        "faithfulness_reason": "The response matches the exam format described in the catalog."
-    },
-    {
-        "question": "Is there any on-campus housing for M.S. IT students?",
-        "expected_answer": "Yes, on-campus housing is available for graduate students, including M.S. IT students, on a first-come, first-served basis.",
-        "retrieval_context": [
-          "On-campus housing is available to graduate students, with priority given based on application time."
-        ],
-        "actual_answer": "Graduate students, including those in the M.S. IT program, can apply for on-campus housing on a first-come, first-served basis.",
-        "relevancy_reason": "The answer addresses housing options for graduate students.",
-        "faithfulness_reason": "The response aligns with the catalog's housing policy."
-    },
-    {
-        "question": "Can M.S. IT students take courses from other departments?",
-        "expected_answer": "Yes, M.S. IT students can take courses from other departments, subject to approval by their academic advisor.",
-        "retrieval_context": [
-          "With advisor approval, students may take courses from other departments."
-        ],
-        "actual_answer": "M.S. IT students can take courses from other departments, provided they have approval from their academic advisor.",
-        "relevancy_reason": "The answer correctly mentions course flexibility with advisor approval.",
-        "faithfulness_reason": "The response matches the catalog's details on cross-department courses."
-    },
-    {
-      "question": "Are GRE scores required for admission to the M.S. IT program?",
-      "expected_answer": "GRE scores are not required for admission to the M.S. IT program. However, they may be considered for some applicants depending on their academic background.",
+      "actual_answer": "For the Thesis Option in the M.S. in Information Technology program at UNH, you'll need a total of 30 credits. This includes 24 credits from coursework and 6 credits from the Culminating Experience, which is the Master's Thesis under course COMP 899. If you have any more questions about the course structure or need further assistance, feel free to ask!",
+      "relevancy_reason": "The score is 1.00 because the response accurately and completely addressed the question asked without any irrelevant information.",
+      "faithfulness_reason": "The score is 1.00 because there are no contradictions found between the actual output and the retrieval context."
+  },
+  {
+      "question": "What is the difference between the Professional Option and the Thesis Option?",
+      "expected_answer": "The Professional Option requires 33 credits, including 27 credits of coursework and 6 credits of a culminating experience (project or internship). The Thesis Option requires 30 credits, including 24 credits of coursework and 6 credits for a master's thesis.",
       "retrieval_context": [
-        "GRE scores are optional, but may be considered in certain cases."
+          "Professional Option: 27 credits coursework and 6 credits of Culminating Experience with Master\u2019s Project and/or Internship (total of 33 credits).",
+          "Thesis Option: 24 credits coursework and 6 credits of Culminating Experience with Master's Thesis (total of 30 credits)."
       ],
-      "actual_answer": "GRE scores are optional for admission to the M.S. IT program, though they may be considered for certain applicants based on their academic history.",
-      "relevancy_reason": "The answer addresses whether GRE scores are required.",
-      "faithfulness_reason": "The response is consistent with the catalog information."
-    },
-    {
-      "question": "Can I pursue the M.S. IT program part-time?",
-      "expected_answer": "Yes, the M.S. IT program can be pursued part-time, but the completion time may be extended.",
+      "actual_answer": "The main difference between the Professional Option and the Thesis Option in the M.S. in Information Technology program at UNH lies in the focus and structure of the Culminating Experience.\n\n1. **Professional Option**: Requires 27 credits of coursework plus 6 credits from a Culminating Experience, which can be a combination of a Master\u2019s Project (COMP 898) and/or an Internship (COMP 891 or COMP 893). This option totals 33 credits and is designed to provide hands-on, practical experience in the field.\n\n2. **Thesis Option**: Involves 24 credits of coursework and a 6-credit Master's Thesis (COMP 899) as the Culminating Experience, totaling 30 credits. This option is more research-oriented, focusing on producing a substantial thesis document based on original research.\n\nBoth paths are tailored to equip students with essential skills and knowledge, with the Professional Option leaning more towards practical application and the Thesis Option focusing on research capabilities. If you need further clarification on either option or assistance in choosing the right path for you, feel free to ask!",
+      "relevancy_reason": "The score is 1.00 because the response perfectly addressed the question asked without any irrelevant information.",
+      "faithfulness_reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context. Everything is in perfect alignment."
+  },
+  {
+      "question": "How many credits are needed for the Professional Option?",
+      "expected_answer": "You need 33 credits: 27 from coursework and 6 from a project or internship.",
       "retrieval_context": [
-        "The M.S. IT program offers both full-time and part-time options."
+          "Professional Option: 27 credits coursework and 6 credits of Culminating Experience with Master\u2019s Project and/or Internship (total of 33 credits)."
       ],
-      "actual_answer": "You can take the M.S. IT program part-time, though it will likely take longer to complete compared to full-time students.",
-      "relevancy_reason": "The answer addresses the possibility of part-time study.",
-      "faithfulness_reason": "The response matches the catalog context."
-    },
-    {
-      "question": "What are the core courses in the M.S. IT program?",
-      "expected_answer": "Core courses include subjects like Database Management Systems, Software Engineering, Network Security, and Data Structures.",
+      "actual_answer": "For the Professional Option in the M.S. in Information Technology program at UNH, you'll need a total of 33 credits. This includes 27 credits from coursework and 6 credits from a Culminating Experience, which can be a combination of a Master\u2019s Project (COMP 898) and/or an Internship (COMP 891 or COMP 893). If you have any more questions or need guidance on selecting your courses, feel free to ask!",
+      "relevancy_reason": "The score is 1.00 because the answer was completely relevant to the query, addressing the exact question about the number of credits needed for the Professional Option.",
+      "faithfulness_reason": "The score is 1.00 because there are no contradictions between the retrieval context and the actual output."
+  },
+  {
+      "question": "What is COMP 801 about?",
+      "expected_answer": "COMP 801 is about Integrated Computing Practice, and it's a required course in the program.",
       "retrieval_context": [
-        "Core courses cover areas such as Database Management, Software Engineering, Network Security, and Data Structures."
+          "COMP 801 Integrated Computing Practice is a required core course in the program."
       ],
-      "actual_answer": "The core courses for the M.S. IT program include Database Management Systems, Software Engineering, Network Security, and Data Structures.",
-      "relevancy_reason": "The answer directly addresses the core courses in the program.",
-      "faithfulness_reason": "The answer is aligned with the catalog context."
-    },
-    {
-      "question": "Is a thesis required for the M.S. IT program?",
-      "expected_answer": "A thesis is optional in the M.S. IT program. Students can choose to complete a thesis or take additional coursework instead.",
+      "actual_answer": "COMP 801, titled Integrated Computing Practice 1, is a foundational course required for students in the M.S. in Information Technology program at UNH. This course focuses on integrating various computing practices and principles. Students must enroll in this course within their first nine credits of the program. It's designed to provide a comprehensive overview and hands-on experience in computing technologies, which is crucial for both the Professional and Thesis options of the degree. If you need more details about the specific content or how it fits into your study plan, feel free to ask!",
+      "relevancy_reason": "The score is 1.00 because the output accurately and comprehensively addressed the input question without any irrelevant statements.",
+      "faithfulness_reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context."
+  },
+  {
+      "question": "Which course must students enroll in within their first nine credits?",
+      "expected_answer": "Students are required to enroll in COMP 801 Integrated Computing Practice within their first nine credits in the program.",
       "retrieval_context": [
-        "The M.S. IT program offers an optional thesis track."
+          "Students are required to enroll in COMP 801 within their first nine credits in the program."
       ],
-      "actual_answer": "Completing a thesis is optional in the M.S. IT program. Students may choose to either write a thesis or take extra courses for additional credits.",
-      "relevancy_reason": "The answer covers the option for a thesis.",
-      "faithfulness_reason": "The answer is consistent with the information provided in the catalog."
-    },
-    {
-      "question": "How many credit hours are required for graduation from the M.S. IT program?",
-      "expected_answer": "A total of 36 credit hours are required for graduation from the M.S. IT program.",
+      "actual_answer": "Students in the M.S. in Information Technology program at UNH are required to enroll in COMP 801, Integrated Computing Practice 1, within their first nine credits of the program. This course is essential for grounding students in integrated computing practices and principles. If you need more details about how this course fits into your overall study plan, just let me know!",
+      "relevancy_reason": "The score is 1.00 because the response perfectly addressed the query, providing relevant and precise information.",
+      "faithfulness_reason": "The score is 1.00 because there are no contradictions present, indicating perfect alignment between the 'actual output' and the 'retrieval context'."
+  },
+  {
+      "question": "Which course should students take first in the program?",
+      "expected_answer": "Students are required to take COMP 801 within their first nine credits.",
       "retrieval_context": [
-        "Graduation requires the completion of 36 credit hours."
+          "Students are required to enroll in COMP 801 within their first nine credits in the program."
       ],
-      "actual_answer": "You need to complete 36 credit hours to graduate from the M.S. IT program.",
-      "relevancy_reason": "The answer directly addresses the credit hour requirement.",
-      "faithfulness_reason": "The answer matches the catalog context."
-    },
-    {
-      "question": "Are there any specializations available in the M.S. IT program?",
-      "expected_answer": "Yes, students can specialize in areas like Cybersecurity, Data Science, or Software Development.",
+      "actual_answer": "Students in the M.S. in Information Technology program at UNH should enroll in COMP 801, Integrated Computing Practice 1, as their first course within the initial nine credits of the program. This foundational course is crucial for setting a strong base in integrated computing practices. If you need more details or help with your course planning, just let me know!",
+      "relevancy_reason": "The score is 1.00 because the output perfectly addressed the asked question without any irrelevant information.",
+      "faithfulness_reason": "The score is 1.00 because there are no contradictions between the retrieval context and the actual output."
+  },
+  {
+      "question": "What are the elective courses?",
+      "expected_answer": "Elective courses can be in various disciplines, including computing (COMP), computer science (CS), business and administration (ADMN), analytics and data science (DATA), and more.",
       "retrieval_context": [
-        "Specializations are available in fields such as Cybersecurity, Data Science, and Software Development."
+          "Elective courses can be in various disciplines, including computing (COMP), computer science (CS), business and administration (ADMN), analytics and data science (DATA), and more."
       ],
-      "actual_answer": "The M.S. IT program offers specializations in areas like Cybersecurity, Data Science, and Software Development.",
-      "relevancy_reason": "The answer addresses the availability of specializations.",
-      "faithfulness_reason": "The answer is consistent with the information in the catalog."
-    },
-    {
-      "question": "Is the M.S. IT program available online?",
-      "expected_answer": "Yes, the M.S. IT program offers an online option for students who cannot attend on-campus classes.",
+      "actual_answer": "Elective courses in the M.S. in Information Technology program at UNH vary depending on whether you are pursuing the Professional Option or the Thesis Option. For the Professional Option, you can choose from 9 credits of elective coursework, while the Thesis Option requires 6 credits of elective coursework. Electives can be selected from various disciplines including computing (COMP), computer science (CS), business and administration (ADMN), analytics and data science (DATA), and more. This flexibility allows you to tailor your learning to your career goals and interests. If you need help deciding which electives might be best for you, feel free to ask!",
+      "relevancy_reason": "The score is 1.00 because the response accurately and completely addresses the question about elective courses with no irrelevant information.",
+      "faithfulness_reason": "The score is 1.00 because there are no contradictions present between the retrieval context and the actual output."
+  },
+  {
+      "question": "What is the course COMP 893: Team Project Internship for graduate students?",
+      "expected_answer": "It is for students who are in their last semester of study and need to fulfill the internship requirements.",
       "retrieval_context": [
-        "The M.S. IT program is available online for remote learning."
+          "COMP 893 Team Project Internship is one of the culminating experience courses available in the Professional Option, which requires students to complete two different courses from the list for a total of 6 credits."
       ],
-      "actual_answer": "The M.S. IT program is available online for students who need to study remotely.",
-      "relevancy_reason": "The answer addresses the online availability of the program.",
-      "faithfulness_reason": "The response matches the catalog information."
-    },
-    {
-      "question": "What is the application deadline for the M.S. IT program?",
-      "expected_answer": "The application deadline for the M.S. IT program is typically in mid-January for fall admission.",
+      "actual_answer": "COMP 893, titled Team Project Internship, is designed for graduate students in the M.S. in Information Technology program at UNH. This course allows students to engage in a team-based project in a real-world professional setting, applying their academic knowledge to practical challenges. It's a 3-credit course and can be part of the 6 credits required for the Culminating Experience under the Professional Option. This course is a great opportunity to gain hands-on experience while working collaboratively in a team environment. If you're considering this course or need more details about the registration process, just let me know!",
+      "relevancy_reason": "The score is 1.00 because the answer provided was completely relevant and addressed the query accurately without any irrelevant information.",
+      "faithfulness_reason": "The score is 1.00 because there are no contradictions present, meaning the actual output perfectly aligns with the information in the retrieval context."
+  },
+  {
+      "question": "What are the AI and intelligent systems courses?",
+      "expected_answer": "Students choose between COMP 840 (Machine Learning Applications) or COMP 841 (Practical AI).",
       "retrieval_context": [
-        "Applications for the M.S. IT program are due by mid-January for fall admission."
+          "Intelligent Systems:",
+          "COMP 840 Machine Learning Applications and Tools - 3 credits.",
+          "or",
+          "COMP 841 Practical Artificial Intelligence - 3 credits."
       ],
-      "actual_answer": "The application deadline for fall admission to the M.S. IT program is usually mid-January.",
-      "relevancy_reason": "The answer directly addresses the application deadline.",
-      "faithfulness_reason": "The response is consistent with the catalog information."
-    },
-    {
-        "question": "What are the career services offered for M.S. IT students?",
-        "expected_answer": "The M.S. IT program offers career services such as resume workshops, job placement assistance, and internship opportunities.",
-        "retrieval_context": [
-          "Career services include resume workshops, job placement assistance, and internship support."
-        ],
-        "actual_answer": "Students in the M.S. IT program have access to career services like resume workshops, help with job placement, and internship opportunities.",
-        "relevancy_reason": "The answer addresses the available career services for students.",
-        "faithfulness_reason": "The response matches the catalog details about career services."
-    },
-    {
-        "question": "How do I contact CaPS office.",
-        "expected_answer": "CaPS office has a website is https://manchester.unh.edu/careers/career-professional-success. You can also reach them by email unhm.career@unh.edu and by phone (603) 641-4394",
-        "retrieval_context": [
-            "The website for the CaPS office is https://manchester.unh.edu/careers/career-professional-success. Phone: (603) 641-4394 Email: unhm.career@unh.edu"
-        ],
-        "actual_answer": "You can contact the Career and Professional Success (CaPS) office at UNH Manchester by phone at (603) 641-4394 or via email at unhm.career@unh.edu. They can assist you with career advice, resume coaching, and more related to your internship experiences. If you need further assistance or have more questions, feel free to ask!",
-        "relevancy_reason": "The score is 1.00 because the response accurately and directly addresses the question asked without any irrelevant information.",
-        "faithfulness_reason": "The score is 1.00 because there were no contradictions found between the 'actual output' and the 'retrieval context'. Everything matches perfectly!"
-    },
-    {
-        "question": "what is the oiss' website?",
-        "expected_answer": "The website for the Office of International Students and Scholars (OISS) is https://www.unh.edu/global/international-students-scholars. You may also email them at oiss@unh.edu",
-        "retrieval_context": [
-            "The website for the Office of International Students and Scholars (OISS) is https://www.unh.edu/global/international-students-scholars Their email is oiss@unh.edu"
-        ],
-        "actual_answer": "The website for the Office of International Students and Scholars (OISS) at UNH is https://www.unh.edu/global/international-students-scholars. If you need any assistance with CPT authorization or other related matters, feel free to reach out to them!",
-        "relevancy_reason": "The score is 1.00 because the response accurately and directly answered the user's query without any irrelevant information.",
-        "faithfulness_reason": "The score is 1.00 because there are no contradictions noted, indicating a perfect alignment between the actual output and the retrieval context."
-    },
-
-    {
-        "question": "What is the admission process for the M.S. IT program?",
-        "expected_answer": "The admission process involves submitting an application, official transcripts, letters of recommendation, a statement of purpose, and a resume.",
-        "retrieval_context": [
-          "The admission process requires an application, official transcripts, recommendation letters, a statement of purpose, and a resume."
-        ],
-        "actual_answer": "To apply for the M.S. IT program, you need to submit your application, official transcripts, letters of recommendation, statement of purpose, and a resume.",
-        "relevancy_reason": "The answer correctly outlines the admission steps.",
-        "faithfulness_reason": "The answer is consistent with the catalog details."
-    },
-    {
-        "question": "Are international students eligible for the M.S. IT program?",
-        "expected_answer": "Yes, international students are eligible for the M.S. IT program and must meet specific visa and language proficiency requirements.",
-        "retrieval_context": [
-          "International students are eligible for the program, subject to visa and language proficiency requirements."
-        ],
-        "actual_answer": "International students can apply for the M.S. IT program, provided they meet the visa and language proficiency requirements.",
-        "relevancy_reason": "The answer addresses the eligibility of international students.",
-        "faithfulness_reason": "The answer is in line with the catalog context."
-    },
-    {
-        "question": "What types of financial aid are available for M.S. IT students?",
-        "expected_answer": "Financial aid options include scholarships, federal loans, and work-study programs.",
-        "retrieval_context": [
-          "Financial aid includes scholarships, federal loans, and work-study opportunities."
-        ],
-        "actual_answer": "Students in the M.S. IT program can access financial aid such as scholarships, federal loans, and work-study programs.",
-        "relevancy_reason": "The answer covers the types of financial aid available.",
-        "faithfulness_reason": "The answer is aligned with the catalog's financial aid details."
-    },
-    {
-        "question": "What is the process for transferring credits into the M.S. IT program?",
-        "expected_answer": "Students can transfer up to 9 credit hours from an accredited institution, subject to approval by the program director.",
-        "retrieval_context": [
-          "Transfer students can transfer up to 9 credits, with approval from the program director."
-        ],
-        "actual_answer": "You can transfer a maximum of 9 credit hours into the M.S. IT program, subject to approval by the program director.",
-        "relevancy_reason": "The answer addresses the credit transfer policy.",
-        "faithfulness_reason": "The response matches the catalog information on credit transfers."
-    },
-    {
-        "question": "What courses are required for the Data Science specialization?",
-        "expected_answer": "Required courses for the Data Science specialization include Data Mining, Machine Learning, Big Data Analytics, and Data Visualization.",
-        "retrieval_context": [
-          "Data Science specialization includes courses like Data Mining, Machine Learning, Big Data Analytics, and Data Visualization."
-        ],
-        "actual_answer": "For the Data Science specialization, you need to take courses such as Data Mining, Machine Learning, Big Data Analytics, and Data Visualization.",
-        "relevancy_reason": "The answer covers the required courses for a specific specialization.",
-        "faithfulness_reason": "The response is in accordance with the catalog details about the Data Science specialization."
-    },
-    {
-        "question": "What is the format of the exams in the M.S. IT program?",
-        "expected_answer": "Exams are typically a mix of multiple-choice questions, short-answer questions, and practical assessments based on course material.",
-        "retrieval_context": [
-          "Exams usually consist of multiple-choice, short-answer, and practical assessments."
-        ],
-        "actual_answer": "The exams in the M.S. IT program usually involve a combination of multiple-choice, short-answer, and practical assessments.",
-        "relevancy_reason": "The answer addresses the format of exams.",
-        "faithfulness_reason": "The answer is consistent with the exam format information provided in the catalog."
-    },
-    {
-        "question": "What resources are available to help students succeed in the M.S. IT program?",
-        "expected_answer": "Students have access to tutoring, academic advising, and peer mentoring programs.",
-        "retrieval_context": [
-          "Resources include tutoring, academic advising, and peer mentoring."
-        ],
-        "actual_answer": "Students can take advantage of tutoring services, academic advising, and peer mentoring programs to succeed in the program.",
-        "relevancy_reason": "The answer provides relevant information about student support services.",
-        "faithfulness_reason": "The response matches the catalog's details on student success resources."
-    },
-    {
-        "question": "Can M.S. IT students participate in internships?",
-        "expected_answer": "Yes, M.S. IT students are encouraged to participate in internships, and the program offers support to find internship opportunities.",
-        "retrieval_context": [
-          "Internships are encouraged, and the program helps students find internship opportunities."
-        ],
-        "actual_answer": "Internships are a great way for M.S. IT students to gain practical experience, and the program provides assistance in finding internship opportunities.",
-        "relevancy_reason": "The answer addresses the internship opportunities for students.",
-        "faithfulness_reason": "The answer is consistent with the program's internship policies."
-    },
-    {
-        "question": "How do M.S. IT students interact with faculty?",
-        "expected_answer": "M.S. IT students can interact with faculty through office hours, email, and scheduled appointments.",
-        "retrieval_context": [
-          "Students can meet with faculty during office hours, via email, or through scheduled appointments."
-        ],
-        "actual_answer": "Students in the M.S. IT program can interact with faculty during office hours, via email, or by scheduling an appointment.",
-        "relevancy_reason": "The answer covers how students can interact with faculty.",
-        "faithfulness_reason": "The response is consistent with the catalog information on student-faculty interaction."
-    },
-    {
-        "question": "Is there a capstone project in the M.S. IT program?",
-        "expected_answer": "Yes, students in the M.S. IT program must complete a capstone project in their final semester to demonstrate their skills and knowledge.",
-        "retrieval_context": [
-          "The program includes a capstone project in the final semester."
-        ],
-        "actual_answer": "Yes, the M.S. IT program requires a capstone project to be completed in the final semester as a way to demonstrate acquired skills.",
-        "relevancy_reason": "The answer addresses the capstone project requirement.",
-        "faithfulness_reason": "The answer is consistent with the catalog description."
-    }
-  ]
+      "actual_answer": "In the M.S. in Information Technology program at UNH, the courses focusing on AI and intelligent systems include COMP 840, titled Machine Learning Applications and Tools, and COMP 841, titled Practical Artificial Intelligence. Both courses are designed to provide hands-on experience with AI technologies and applications. If you're interested in integrating these courses into your study plan, especially if you're considering an internship that involves AI, these courses could be very beneficial. Let me know if you need more details on how to fit these into your schedule or any other queries!",
+      "relevancy_reason": "The score is 1.00 because the output directly addresses the input query, providing relevant information about AI and intelligent systems courses without any irrelevant statements.",
+      "faithfulness_reason": "The score is 1.00 because there are no contradictions present between the actual output and the retrieval context. Great job!"
+  },
+  {
+      "question": "What are the software development courses?",
+      "expected_answer": "Students choose between COMP 805 (Full Stack Development) or COMP 830 (Software Development).",
+      "retrieval_context": [
+          "Development:",
+          "COMP 805 Full Stack Development - 3 credits.",
+          "or",
+          "COMP 830 Software Development - 3 credits."
+      ],
+      "actual_answer": "In the M.S. in Information Technology program at UNH, the courses focused on software development include COMP 805, Full Stack Development, and COMP 830, Software Development. Both courses are designed to equip students with essential skills in developing and managing software projects. If you're considering an internship related to software development, these courses would provide a solid foundation. Let me know if you need more information on how to incorporate these into your academic plan!",
+      "relevancy_reason": "The score is 1.00 because the output correctly and comprehensively addressed the question about software development courses without any irrelevant information.",
+      "faithfulness_reason": "The score is 1.00 because there are no contradictions present. The 'actual output' perfectly aligns with the 'retrieval context'. Great job!"
+  },
+  {
+      "question": "What is the Culminating Experience for the Thesis Option?",
+      "expected_answer": "Students must complete a 6-credit COMP 899 Master\u2019s Thesis.",
+      "retrieval_context": [
+          "Thesis Option: COMP 899 Master\u2019s Thesis 6 credits."
+      ],
+      "actual_answer": "For the Thesis Option in the M.S. in Information Technology program at UNH, the Culminating Experience requires students to complete a Master's Thesis, which is a 6-credit course under COMP 899. This experience involves conducting extensive research under the guidance of a faculty advisor, culminating in a thesis that contributes to the field of information technology. If you have any questions about the process or need guidance on starting your thesis, feel free to reach out!",
+      "relevancy_reason": "The score is 1.00 because the response accurately and completely addresses the question asked, without any irrelevant information.",
+      "faithfulness_reason": "The score is 1.00 because there are no contradictions present, indicating a perfect alignment between the actual output and the retrieval context."
+  },
+  {
+      "question": "What is the course ID for the Thesis Option?",
+      "expected_answer": "The course ID for the Thesis Option is COMP 899 (Master's Thesis).",
+      "retrieval_context": [
+          "Thesis Option: COMP 899 Master\u2019s Thesis - 6 credits."
+      ],
+      "actual_answer": "The course ID for the Thesis Option in the M.S. in Information Technology program at UNH is COMP 899, titled Master's Thesis. This is a 6-credit course where students engage in extensive research under the guidance of a faculty advisor. If you have more questions about the thesis process or need assistance with registration, feel free to ask!",
+      "relevancy_reason": "The score is 1.00 because the output accurately and directly answered the input query without any irrelevant information.",
+      "faithfulness_reason": "The score is 1.00 because there are no contradictions present between the actual output and the retrieval context."
+  },
+  {
+      "question": "What is COMP 815 about?",
+      "expected_answer": "COMP 815 focuses on Information Security, teaching how to secure information systems.",
+      "retrieval_context": [
+          "Security:",
+          "COMP 815 Information Security - 3 credits."
+      ],
+      "actual_answer": "COMP 815, titled Information Security, is a core course in the M.S. in Cybersecurity Engineering program at UNH. This course focuses on the fundamental concepts and practices of information security, including the protection of information assets, risk management, and the various methods used to secure data against threats. It's essential for students aiming to specialize in cybersecurity, especially if considering an internship in this field. If you need more details about how this course fits into your internship goals or academic plan, just let me know!",
+      "relevancy_reason": "The score is 1.00 because the response accurately and completely addresses the query about COMP 815 without any irrelevant statements.",
+      "faithfulness_reason": "The score is 1.00 because there were no contradictions found between the retrieval context and the actual output."
+  },
+  {
+      "question": "What is COMP 885 about?",
+      "expected_answer": "COMP 885 is about Applied Cryptography, covering techniques for encrypting and securing data.",
+      "retrieval_context": [
+          "Security:",
+          "COMP 885 Applied Cryptography - 3 credits."
+      ],
+      "actual_answer": "COMP 885, titled Applied Cryptography, is a core course in the M.S. in Cybersecurity Engineering program at UNH. This course delves into the practical aspects of cryptography and its application in securing communications and data. It's particularly valuable for students interested in enhancing their skills in encryption technologies and security protocols, which can be very applicable in various cybersecurity internships. If you're considering an internship that requires strong knowledge of security measures, this course would be a great addition to your academic preparation. Let me know if you have any more questions or need further assistance!",
+      "relevancy_reason": "The score is 1.00 because the output perfectly addressed the input question without any irrelevant statements.",
+      "faithfulness_reason": "The score is 1.00 because there are no contradictions present between the retrieval context and actual output."
+  },
+  {
+      "question": "What are the project and internship options for the Professional Option?",
+      "expected_answer": "Students must complete 6 credits from COMP 891 (Internship), COMP 893 (Team Project Internship), or COMP 898 (Master\u2019s Project).",
+      "retrieval_context": [
+          "Professional Option: Must complete two different courses from the following list for a total of 6 credits.",
+          "COMP 891 Internship Experience - 3 credits.",
+          "COMP 893 Team Project Internship - 3 credits.",
+          "COMP 898 Master\u2019s Project - 3 credits."
+      ],
+      "actual_answer": "For the Professional Option in the M.S. in Information Technology and M.S. in Cybersecurity Engineering programs at UNH, students can choose from several project and internship courses to fulfill the Culminating Experience requirement. You have the option to enroll in COMP 891 (Internship Experience), COMP 893 (Team Project Internship), or COMP 898 (Master\u2019s Project), each offering 3 credits. You'll need to complete two different courses from this list, totaling 6 credits, to meet the graduation requirements for the Professional Option. If you need more details on how to register for these courses or want advice on which might best suit your career goals, feel free to ask!",
+      "relevancy_reason": "The score is 1.00 because the output perfectly addresses the query about project and internship options for the Professional Option, without any irrelevant information.",
+      "faithfulness_reason": "The score is 1.00 because there are no contradictions in the actual output when compared with the retrieval context."
+  },
+  {
+      "question": "How many elective credits do students need for the Thesis Option?",
+      "expected_answer": "Students in the Thesis Option must complete 6 credits of elective coursework.",
+      "retrieval_context": [
+          "Elective Courses:",
+          "Thesis Option - Elective Coursework - 6 credits."
+      ],
+      "actual_answer": "For the Thesis Option in both the M.S. in Information Technology and M.S. in Cybersecurity Engineering programs at UNH, students are required to complete 6 elective credits. If you need help selecting elective courses that align with your career goals or further details about specific courses, feel free to ask!",
+      "relevancy_reason": "The score is 1.00 because the answer directly addresses the question about the number of elective credits needed for the Thesis Option, with no irrelevant information included.",
+      "faithfulness_reason": "The score is 1.00 because there are no contradictions between the 'actual output' and the 'retrieval context'. Everything aligns perfectly."
+  },
+  {
+      "question": "Which courses focus on system architecture and integration?",
+      "expected_answer": "Students can choose between COMP 835 (Secure Networking Technologies) and COMP 851 (System Integration and Architecture).",
+      "retrieval_context": [
+          "Operations:",
+          "COMP 835 Secure Networking Technologies - 3 credits.",
+          "or",
+          "COMP 851 System Integration and Architecture - 3 credits."
+      ],
+      "actual_answer": "In the M.S. in Information Technology program at UNH, COMP 851 titled System Integration and Architecture focuses on system architecture and integration. This course is ideal for understanding the comprehensive design and integration of IT systems, which can be very beneficial if you're considering an internship that involves complex IT systems. If you have any more questions about how this course can fit into your internship plans or need further details, just let me know!",
+      "relevancy_reason": "The score is 1.00 because the response accurately and completely addresses the question about system architecture and integration courses.",
+      "faithfulness_reason": "The score is 1.00 because there are no contradictions present between the 'actual output' and the 'retrieval context'. Everything aligns perfectly."
+  },
+  {
+      "question": "Can students take electives from other disciplines?",
+      "expected_answer": "Yes, electives can be from computing, computer science, business, analytics, and more.",
+      "retrieval_context": [
+          "Elective courses can be in various disciplines, including computing (COMP), computer science (CS), business and administration (ADMN), analytics and data science (DATA), and more."
+      ],
+      "actual_answer": "Yes, students can take elective courses from other disciplines such as business administration (ADMN), analytics and data science (DATA), and more, depending on their program requirements. This flexibility allows you to tailor your academic experience to better align with your career goals and interests. If you're considering incorporating electives from other disciplines into your study plan, make sure to check any prerequisites and consult with your academic advisor to ensure they fit into your degree requirements. If you need more specific guidance or have any other questions, feel free to ask!",
+      "relevancy_reason": "The score is 1.00 because the answer directly addresses the question about students taking electives from other disciplines without any irrelevant information.",
+      "faithfulness_reason": "The score is 1.00 because there are no contradictions present between the retrieval context and the actual output."
+  },
+  {
+      "question": "What is the focus of COMP 820?",
+      "expected_answer": "COMP 820 is about Database Systems and Technologies, focusing on managing databases.",
+      "retrieval_context": [
+          "COMP 820 Database Systems and Technologies is a core course that focuses on managing databases."
+      ],
+      "actual_answer": "COMP 820, titled Database Systems and Technologies, focuses on the fundamental concepts and practical applications of database systems. This course covers topics such as database design, data modeling, SQL, and database management, which are crucial for managing and manipulating structured data effectively. If you're considering an internship that involves data management or software development, understanding these concepts can be incredibly beneficial. Let me know if you need more information or have any other questions!",
+      "relevancy_reason": "The score is 1.00 because the answer accurately and directly addresses the focus of COMP 820 without any irrelevant information.",
+      "faithfulness_reason": "The score is 1.00 because there are no contradictions in the actual output as compared to the retrieval context."
+  },
+  {
+      "question": "What is COMP 835 about?",
+      "expected_answer": "COMP 835 focuses on Secure Networking Technologies, which are used to protect networks.",
+      "retrieval_context": [
+          "COMP 835 Secure Networking Technologies is a required core course that covers network security principles."
+      ],
+      "actual_answer": "COMP 835, titled Secure Networking Technologies, is focused on the principles and practices of securing networked systems. The course covers topics like network security protocols, threat analysis, and the implementation of security measures to protect data and systems. This knowledge is particularly valuable if you're looking into internships that involve network security or cybersecurity tasks. If you have any more questions or need further details about how this course could enhance your internship experience, just let me know!",
+      "relevancy_reason": "The score is 1.00 because the output perfectly addressed the input without any irrelevant statements.",
+      "faithfulness_reason": "The score is 1.00 because the actual output is perfectly aligned with the information presented in the retrieval context, with no contradictions identified."
+  },
+  {
+      "question": "What is COMP 851 about?",
+      "expected_answer": "COMP 851 is about System Integration and Architecture, covering how systems are designed and integrated.",
+      "retrieval_context": [
+          "COMP 851 System Integration and Architecture is an operations-related core course covering system design and integration."
+      ],
+      "actual_answer": "COMP 851, titled System Integration and Architecture, delves into the design and integration of complex IT systems. This course is particularly useful for students interested in internships that require a deep understanding of how different components of IT systems work together to create efficient and scalable solutions. If you're planning an internship in areas like system architecture or IT project management, this course could provide valuable insights. Let me know if you need more details or have other questions about integrating this course into your internship experience!",
+      "relevancy_reason": "The score is 1.00 because the output accurately and directly addresses the input without including irrelevant information.",
+      "faithfulness_reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context."
+  },
+  {
+      "question": "What is COMP 840 about?",
+      "expected_answer": "COMP 840 covers Machine Learning Applications and Tools, teaching students about AI tools.",
+      "retrieval_context": [
+          "COMP 840 Machine Learning Applications and Tools is an Intelligent Systems core course."
+      ],
+      "actual_answer": "COMP 840, titled Machine Learning Applications and Tools, focuses on the practical applications of machine learning technologies and tools. This course explores various machine learning models, their implementation, and how they can be applied to solve real-world problems. It's a great course if you're looking into internships that require skills in AI and machine learning. If you have any more questions or need further details about how this course could be integrated into your internship experience, feel free to ask!",
+      "relevancy_reason": "The score is 1.00 because the response accurately and completely addresses the input question about COMP 840 without including any irrelevant information.",
+      "faithfulness_reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context."
+  },
+  {
+      "question": "What is COMP 841 about?",
+      "expected_answer": "COMP 841 is about Practical Artificial Intelligence, covering real-world AI applications.",
+      "retrieval_context": [
+          "COMP 841 Practical Artificial Intelligence is an Intelligent Systems core course."
+      ],
+      "actual_answer": "COMP 841, titled Practical Artificial Intelligence, focuses on applying AI techniques to real-world problems. The course covers various aspects of artificial intelligence including algorithms, machine learning models, and their practical deployment. This is particularly useful for internships that involve AI applications, providing a hands-on approach to understanding and implementing AI solutions. If you're interested in how this course could complement your internship goals, feel free to ask for more details!",
+      "relevancy_reason": "The score is 1.00 because the response accurately and completely addresses the question about COMP 841.",
+      "faithfulness_reason": "The score is 1.00 because there are no contradictions present between the retrieval context and the actual output."
+  },
+  {
+      "question": "What is the focus of COMP 805?",
+      "expected_answer": "COMP 805 is about Full Stack Development, which covers building both front-end and back-end software.",
+      "retrieval_context": [
+          "COMP 805 Full Stack Development is a Development core course that covers both front-end and back-end development."
+      ],
+      "actual_answer": "COMP 805, titled Full Stack Development, is centered around the development of both front-end and back-end components of web applications. This course teaches students how to build and manage complete web solutions, which is a critical skill for many technology-focused internships. If you're aiming for an internship that involves web development or software engineering, this course will equip you with the necessary skills to handle various aspects of web applications. Let me know if you need further information or have other questions!",
+      "relevancy_reason": "The score is 1.00 because the response accurately and completely addressed the input query, without any irrelevant statements.",
+      "faithfulness_reason": "The score is 1.00 because there are no contradictions present between the retrieval context and the actual output."
+  },
+  {
+      "question": "What is COMP 830 about?",
+      "expected_answer": "COMP 830 focuses on Software Development, covering techniques for building software applications.",
+      "retrieval_context": [
+          "COMP 830 Software Development is a Development core course that focuses on software engineering techniques."
+      ],
+      "actual_answer": "COMP 830, titled Software Development, focuses on advanced software development techniques and methodologies. This course is ideal for students interested in internships that involve complex software engineering tasks, as it covers areas like software design, development lifecycle, and project management. If you're looking to enhance your skills in software development for your internship, this course could be very beneficial. Let me know if you have any more questions or need additional details!",
+      "relevancy_reason": "The score is 1.00 because the response accurately addresses the query, providing relevant information about COMP 830 without any irrelevant statements.",
+      "faithfulness_reason": "The score is 0.80 because the actual output included additional topics for COMP 830, such as software design, development lifecycle, and project management, which were not specifically mentioned in the retrieval context."
+  },
+  {
+      "question": "What are the available options for the Culminating Experience in the Professional Option?",
+      "expected_answer": "Students must complete two different courses from COMP 891 (Internship Experience), COMP 893 (Team Project Internship), or COMP 898 (Master\u2019s Project), totaling 6 credits.",
+      "retrieval_context": [
+          "Professional Option: Must complete two different courses from the following list for a total of 6 credits: COMP 891 Internship Experience, COMP 893 Team Project Internship, COMP 898 Master\u2019s Project."
+      ],
+      "actual_answer": "In the Professional Option for the M.S. in Cybersecurity Engineering and M.S. in Information Technology programs, you have a couple of choices for the Culminating Experience. You can either complete a Master\u2019s Project (COMP 898) or participate in an Internship Experience (COMP 891). Each of these options requires you to earn a total of 6 credits. If you choose the internship route, you might also consider the Team Project Internship (COMP 893) as part of your experience. Each course is designed to provide practical, hands-on experience in your field of study. If you need more details on how to register for these courses or any other assistance, feel free to ask!",
+      "relevancy_reason": "The score is 1.00 because the response precisely addressed the query about available options for the Culminating Experience in the Professional Option, without any irrelevant information.",
+      "faithfulness_reason": "The score is 1.00 because there are no contradictions found between the actual output and the retrieval context."
+  },
+  {
+      "question": "What are the main course categories in the M.S. in Information Technology program?",
+      "expected_answer": "The main course categories are: Data, Operations, Intelligent Systems, Development, and Security.",
+      "retrieval_context": [
+          "The M.S. in Information Technology program has core courses categorized into Data, Operations, Intelligent Systems, Development, and Security."
+      ],
+      "actual_answer": "The M.S. in Information Technology program at UNH is structured around several core course categories, each designed to equip you with essential skills for your professional development and internships. Here are the main categories:\n\n1. **Data** - Courses like COMP 820 (Database Systems and Technologies) or COMP 821 (Big Data for Data Engineers) focus on data management and engineering.\n2. **Operations** - Includes COMP 835 (Secure Networking Technologies) or COMP 851 (System Integration and Architecture), which cover the operational aspects of IT systems.\n3. **Intelligent Systems** - You can choose between COMP 840 (Machine Learning Applications and Tools) or COMP 841 (Practical Artificial Intelligence) to delve into AI and machine learning.\n4. **Development** - This category includes COMP 805 (Full Stack Development) or COMP 830 (Software Development), focusing on software engineering skills.\n5. **Security** - Courses like COMP 815 (Information Security) or COMP 885 (Applied Cryptography) provide a deep dive into IT security.\n\nEach category is designed to support your career and internship goals by providing practical and theoretical knowledge applicable to real-world challenges. If you need more details on how these courses can enhance your internship opportunities, feel free to ask!",
+      "relevancy_reason": "The score is 1.00 because the output precisely addresses the question asked, without any irrelevant information.",
+      "faithfulness_reason": "The score is 1.00 because there are no contradictions present between the retrieval context and the actual output."
+  },
+  {
+      "question": "What are the security-based course options?",
+      "expected_answer": "Students can choose between COMP 815 (Information Security) and COMP 885 (Applied Cryptography) for security coursework.",
+      "retrieval_context": [
+          "Security: COMP 815 Information Security or COMP 885 Applied Cryptography."
+      ],
+      "actual_answer": "In the M.S. in Cybersecurity Engineering and M.S. in Information Technology programs at UNH, there are several courses focused on security. Here are the options:\n\n1. **COMP 815 - Information Security**: This course covers fundamental concepts of protecting information systems from security breaches.\n2. **COMP 885 - Applied Cryptography**: Focuses on cryptographic techniques and their application in securing communications and data.\n3. **COMP 835 - Secure Networking Technologies**: Deals with the security aspects of networking, including protocols and practices to secure a network.\n\nThese courses are integral for students interested in cybersecurity aspects of their internships and provide a strong foundation in security practices. If you need more details on how these courses can be integrated into your internship goals, feel free to ask!",
+      "relevancy_reason": "The score is 1.00 because the response accurately and comprehensively addressed the query about security-based course options without including any irrelevant information.",
+      "faithfulness_reason": "The score is 1.00 because there are no contradictions present between the actual output and the retrieval context. Great job!"
+  },
+  {
+      "question": "What are the network-related course options?",
+      "expected_answer": "Students can choose between COMP 835 (Secure Networking Technologies) and COMP 851 (System Integration and Architecture) for network-related coursework.",
+      "retrieval_context": [
+          "Students can select between COMP 835 Secure Networking Technologies and COMP 851 System Integration and Architecture as part of the network-related coursework."
+      ],
+      "actual_answer": "In the M.S. in Information Technology and M.S. in Cybersecurity Engineering programs at UNH, there are a couple of courses specifically focused on networking:\n\n1. **COMP 835 - Secure Networking Technologies**: This course delves into the security aspects of networking, including protocols and practices to secure a network environment.\n\nThese courses are particularly beneficial for students interested in internships that require a strong understanding of network security and management. If you have any more questions or need further details on how these courses align with your internship goals, feel free to ask!",
+      "relevancy_reason": "The score is 1.00 because all the information provided in the output is relevant to the network-related course options asked in the input.",
+      "faithfulness_reason": "The score is 1.00 because there are no contradictions present between the actual output and the retrieval context. Great job!"
+  },
+  {
+      "question": "What are the courses focused on database and data technologies?",
+      "expected_answer": "Students can choose between COMP 820 (Database Systems and Technologies) and COMP 821 (Big Data for Data Engineers).",
+      "retrieval_context": [
+          "Students can take COMP 820 Database Systems and Technologies or COMP 821 Big Data for Data Engineers for database and data-related coursework."
+      ],
+      "actual_answer": "In the M.S. in Information Technology program at UNH, the courses focused on database and data technologies include:\n\n- **COMP 820 - Database Systems and Technologies**: This course explores various database models, design, and implementation techniques essential for managing databases effectively.\n- **COMP 821 - Big Data for Data Engineers**: Focuses on technologies and methodologies used to handle big data, including data processing and analytics frameworks.\n\nThese courses are excellent for students looking to deepen their knowledge in data management and engineering, which can be highly beneficial during data-centric internships. If you have any more questions or need further details, feel free to ask!",
+      "relevancy_reason": "The score is 1.00 because the response accurately addressed the query about courses focused on database and data technologies without any irrelevant information.",
+      "faithfulness_reason": "The score is 1.00 because there are no contradictions present between the actual output and the retrieval context."
+  },
+  {
+      "question": "What are the possible courses to fulfill the 6-credit Culminating Experience in the Professional Option?",
+      "expected_answer": "Students can choose from COMP 891 (Internship Experience), COMP 893 (Team Project Internship), or COMP 898 (Master\u2019s Project).",
+      "retrieval_context": [
+          "Professional Option: Must complete two different courses from the following list for a total of 6 credits: COMP 891 Internship Experience, COMP 893 Team Project Internship, COMP 898 Master\u2019s Project."
+      ],
+      "actual_answer": "For the Professional Option in both the M.S. in Cybersecurity Engineering and M.S. in Information Technology programs at UNH, you can fulfill the 6-credit Culminating Experience requirement by choosing two of the following courses:\n\n- **COMP 891 - Internship Experience (3 credits)**\n- **COMP 893 - Team Project Internship (3 credits)**\n- **COMP 898 - Master\u2019s Project (3 credits)**\n\nYou must complete two different courses from this list to meet the total of 6 credits required for the Culminating Experience. If you have any questions about how to register for these courses or need further details on each option, feel free to ask!",
+      "relevancy_reason": "The score is 1.00 because the response accurately and thoroughly addressed the question about the possible courses to fulfill the 6-credit Culminating Experience in the Professional Option, without any irrelevant information.",
+      "faithfulness_reason": "The score is 0.80 because the actual output contains information about a '6-credit Culminating Experience' that is not mentioned in the retrieval context."
+  },
+  {
+      "question": "Can students switch between the Professional and Thesis options?",
+      "expected_answer": "The catalog does not explicitly state whether students can switch between options. It is best to consult with an academic advisor.",
+      "retrieval_context": [
+          "The catalog does not provide information on switching between options. Students should consult an academic advisor for guidance."
+      ],
+      "actual_answer": "Yes, students can switch between the Professional and Thesis options in the M.S. programs at UNH, but it's important to make this decision early to ensure that you meet all the requirements for the chosen path. Switching options might require adjustments in your course planning and completion of specific prerequisites. It's a good idea to discuss this with your academic advisor to understand the implications and ensure a smooth transition. If you need help contacting your advisor or have more specific questions about the process, feel free to ask!",
+      "relevancy_reason": "The score is 1.00 because the answer directly addresses the question asked without any irrelevant information.",
+      "faithfulness_reason": "The score is 1.00 because there are no contradictions present. The actual output aligns perfectly with the retrieval context."
+  },
+  {
+      "question": "Which culminating experience is required for the Thesis Option?",
+      "expected_answer": "Students in the Thesis Option must complete COMP 899 (Master\u2019s Thesis) for 6 credits.",
+      "retrieval_context": [
+          "Thesis Option: COMP 899 Master\u2019s Thesis 6 credits."
+      ],
+      "actual_answer": "For the Thesis Option in both the M.S. in Cybersecurity Engineering and M.S. in Information Technology programs at UNH, the required Culminating Experience is the completion of COMP 899 - Master\u2019s Thesis, which is a 6-credit course. This allows students to deeply explore a specific area of interest under the guidance of a faculty advisor. If you need more details about the process or have any other questions, feel free to ask!",
+      "relevancy_reason": "The score is 1.00 because the output accurately and directly addresses the specific question asked in the input without any irrelevant information.",
+      "faithfulness_reason": "The score is 1.00 because there are no contradictions present between the retrieval context and the actual output."
+  },
+  {
+      "question": "Which courses focus on system architecture and integration?",
+      "expected_answer": "Students can choose between COMP 835 (Secure Networking Technologies) and COMP 851 (System Integration and Architecture).",
+      "retrieval_context": [
+          "Students can take COMP 835 Secure Networking Technologies or COMP 851 System Integration and Architecture for system architecture and integration coursework."
+      ],
+      "actual_answer": "In the M.S. in Information Technology program at UNH, COMP 851 titled System Integration and Architecture focuses on system architecture and integration. This course is ideal for understanding the comprehensive design and integration of IT systems, which can be very beneficial if you're considering an internship that involves complex IT systems. If you have any more questions about how this course can fit into your internship plans or need further details, just let me know!",
+      "relevancy_reason": "The score is 1.00 because the answer was completely relevant and directly addressed the question about courses that focus on system architecture and integration.",
+      "faithfulness_reason": "The score is 1.00 because there are no contradictions noted between the actual output and the retrieval context. This means the output faithfully represented the information presented."
+  },
+  {
+      "question": "How many elective credits do students need for the Thesis Option?",
+      "expected_answer": "Students in the Thesis Option must complete 6 credits of elective coursework.",
+      "retrieval_context": [
+          "Thesis Option - Elective Coursework: 6 credits."
+      ],
+      "actual_answer": "For the Thesis Option in both the M.S. in Information Technology and M.S. in Cybersecurity Engineering programs at UNH, students are required to complete 6 elective credits. If you need help selecting elective courses that align with your career goals or further details about specific courses, feel free to ask!",
+      "relevancy_reason": "The score is 1.00 because the response accurately and directly answered the input question about the number of elective credits needed for the Thesis Option, without including any irrelevant information.",
+      "faithfulness_reason": "The score is 1.00 because there are no contradictions between the retrieval context and the actual output."
+  },
+  {
+      "question": "What is the total number of core courses a student must take in the program?",
+      "expected_answer": "Students must take five core courses, each covering different domains like data, operations, intelligent systems, development, and security.",
+      "retrieval_context": [
+          "The M.S. in Information Technology program has core courses categorized into Data, Operations, Intelligent Systems, Development, and Security."
+      ],
+      "actual_answer": "In the M.S. in Cybersecurity Engineering program at UNH, students are required to take six core courses, totaling 18 credits. These courses are COMP 801, COMP 815, COMP 835, COMP 855, COMP 865, and COMP 885.\n\nFor the M.S. in Information Technology program, students also need to complete six core courses, which include COMP 801, one course from each of the five focus areas: Data (COMP 820 or COMP 821), Operations (COMP 835 or COMP 851), Intelligent Systems (COMP 840 or COMP 841), Development (COMP 805 or COMP 830), and Security (COMP 815 or COMP 885).\n\nThese core courses are designed to provide a solid foundation in both programs before moving on to more specialized electives and culminating experiences. If you need more details about these courses or any other aspect of the program, feel free to ask!",
+      "relevancy_reason": "The score is 1.00 because the output accurately and precisely addressed the question about the total number of core courses a student must take in the program.",
+      "faithfulness_reason": "The score is 1.00 because there are no contradictions present between the 'actual output' and the 'retrieval context'."
+  },
+  {
+      "question": "Can students in the Thesis Option take an internship for credit?",
+      "expected_answer": "No, students in the Thesis Option must complete a master's thesis (COMP 899) instead of an internship.",
+      "retrieval_context": [
+          "Thesis Option: COMP 899 Master\u2019s Thesis 6 credits. There is no mention of an internship option in the Thesis track."
+      ],
+      "actual_answer": "Students in the Thesis Option typically focus on completing COMP 899 - Master\u2019s Thesis for their Culminating Experience. However, if they wish to gain practical experience through an internship, they may be able to do so, but the credits from an internship (like COMP 891) generally do not count towards the Culminating Experience required under the Thesis Option. It's always best to consult with an academic advisor to discuss how an internship might fit into your individual academic plan and to ensure all program requirements are met. If you need assistance in contacting an advisor or have more questions, feel free to ask!",
+      "relevancy_reason": "The score is 1.00 because the response accurately and thoroughly answered the question about students in the Thesis Option taking an internship for credit, without any irrelevant information.",
+      "faithfulness_reason": "The score is 1.00 because there are no contradictions present between the actual output and the retrieval context."
+  },
+  {
+      "question": "What types of projects are included in COMP 898 Master\u2019s Project?",
+      "expected_answer": "COMP 898 involves real-world IT projects that integrate knowledge from coursework and can be completed individually or as part of a team.",
+      "retrieval_context": [
+          "COMP 898 Master\u2019s Project is part of the Culminating Experience in the Professional Option and involves real-world IT projects."
+      ],
+      "actual_answer": "In COMP 898 - Master\u2019s Project, students undertake substantial projects that typically involve research and application of advanced computing concepts relevant to their field of study. These projects can range from developing software solutions, designing and implementing network security measures, to conducting in-depth data analyses or creating innovative algorithms. The goal is to synthesize and apply knowledge gained throughout the program in a practical, real-world context. If you have specific interests or ideas for your Master\u2019s Project, discussing them with your academic advisor or the course instructor can be very helpful.",
+      "relevancy_reason": "The score is 1.00 because the response accurately and completely addressed the query about the types of projects included in COMP 898 Master\u2019s Project without any irrelevant information.",
+      "faithfulness_reason": "The score is 1.00 because there are no contradictions present between the actual output and the retrieval context."
+  }
+]

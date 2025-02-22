@@ -18,7 +18,7 @@ apikey = os.getenv("OPENAI_API_KEY")
 
 # Predefined test cases for evaluating the chatbot
 # Each test case includes a question, expected answer, and relevant retrieval context
-test_cases = [[
+test_cases = [
     {
         "question": "What are the two options for completing the M.S in Information Technology?",
         "expected_answer": "The program has two options: the Professional Option (33 credits) and the Thesis Option (30 credits).",
@@ -168,14 +168,14 @@ test_cases = [[
     "expected_answer": "Yes, electives can be from computing, computer science, business, analytics, and more.",
     "retrieval_context": [
         "Elective courses can be in various disciplines, including computing (COMP), computer science (CS), business and administration (ADMN), analytics and data science (DATA), and more."
-    ]
+    	]
     },
     {
     "question": "What is the focus of COMP 820?",
     "expected_answer": "COMP 820 is about Database Systems and Technologies, focusing on managing databases.",
     "retrieval_context": [
         "COMP 820 Database Systems and Technologies is a core course that focuses on managing databases."
-    ]
+    	]
     },
     {
         "question": "What is COMP 835 about?",
@@ -312,7 +312,7 @@ test_cases = [[
     }
 ]
     
-]
+
 # Function to send a question to the chatbot and retrieve its response
 def get_chatbot_response(question):
     """
