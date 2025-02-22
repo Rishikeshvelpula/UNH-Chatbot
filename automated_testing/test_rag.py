@@ -1,7 +1,7 @@
 """
 File: test_rag.py
-Author: Sindhu Priya Itukulapati
-Contributors: Nicholas Phenner
+Author: Venkat Sai Vainala
+Contributors: Deepthi Velicherla
 Date: 11-30-2024
 
 """
@@ -18,357 +18,299 @@ apikey = os.getenv("OPENAI_API_KEY")
 
 # Predefined test cases for evaluating the chatbot
 # Each test case includes a question, expected answer, and relevant retrieval context
-test_cases = [
+test_cases = [[
     {
-        "question": "what majors are required to take internship courses?",
-        "expected_answer": "Students from all computing majors are required to take internship courses. This includes undergraduate Computer Information Systems Major (CIS), Computer Science (CS) Major, and at the graduate level: M.S. Information Technology Major and M.S. Cybersecurity Engineering Major.",
+        "question": "What are the two options for completing the M.S in Information Technology?",
+        "expected_answer": "The program has two options: the Professional Option (33 credits) and the Thesis Option (30 credits).",
         "retrieval_context": [
-            "Internship courses are required for all computing major students. This includes undergraduate Computer Information Systems Major (CIS), Computer Science (CS) Major, and at the graduate level: M.S. Information Technology Major and M.S. Cybersecurity Engineering Major."
+            "The M.S. in Information Technology program has two options for completion:",
+            "Professional Option: 27 credits coursework and 6 credits of Culminating Experience with Master’s Project and/or Internship (total of 33 credits).",
+            "Thesis Option: 24 credits coursework and 6 credits of Culminating Experience with Master's Thesis (total of 30 credits)."
         ]
     },
     {
-        "question": "what should I do to get an internship?",
-        "expected_answer": "You can first start your search from UNH Handshake website. You can also apply for jobs directly through the website of the company or organization you are interested in, or through job websites such as LinkedIn, Indeed and Hired. Do attend internship fair on both Manchester and Durham campus, and speak with family, friends, and faculty. Career and Professional Success office can help you with resume writing, interview coaching and other career advice.",
+        "question": "How many credits are needed for the Thesis Option?",
+        "expected_answer": "You need 30 credits: 24 from coursework and 6 from a master's thesis.",
         "retrieval_context": [
-            "Students are encouraged to start their search on Handshake as most of the employers who posted their jobs are looking for UNH students. Students can also apply for jobs through the website of the company/organization they are interested in, or through job websites such as LinkedIn, Indeed and Hired. Do attend internship fair on both Manchester and Durham campus, and speak with family, friends, and faculty. Career and Professional Success office can help you with resume writing, interview coaching and other career advice."
+            "Thesis Option: 24 credits coursework and 6 credits of Culminating Experience with Master's Thesis (total of 30 credits)."
         ]
     },
     {
-        "question": "How can I register my internship experience on Handshake?",
-        "expected_answer": " To register your internship experience on Handshake, please follow these steps: 1. Login to Handshake. 2. On the top right corner, under Career Center, go to Experiences. 3. Click on 'Request an Experience' and fill out the form. 4. Your internship experience must be approved by your site supervisor and your course instructor. 5. Make sure to include at least three well-developed learning objectives. If you have any questions related to registering your internship experience on Handshake, please contact the Career and Professional Success office.",
+        "question": "What is the difference between the Professional Option and the Thesis Option?",
+        "expected_answer": "The Professional Option requires 33 credits, including 27 credits of coursework and 6 credits of a culminating experience (project or internship). The Thesis Option requires 30 credits, including 24 credits of coursework and 6 credits for a master's thesis.",
         "retrieval_context": [
-            " To register your internship experience on Handshake, please follow these steps: 1. Login to Handshake. 2. On the top right corner, under Career Center, go to Experiences. 3. Click on 'Request an Experience' and fill out the form. 4. Your internship experience must be approved by your site supervisor and your course instructor. 5. Make sure to include at least three well-developed learning objectives. If you have any questions related to registering your internship experience on Handshake, please contact the Career and Professional Success office."
+            "Professional Option: 27 credits coursework and 6 credits of Culminating Experience with Master’s Project and/or Internship (total of 33 credits).",
+            "Thesis Option: 24 credits coursework and 6 credits of Culminating Experience with Master's Thesis (total of 30 credits)."
         ]
     },
     {
-        "question": "what are the internship course options for undergrads?",
-        "expected_answer": "If you are an undergraduate student, you need to take COMP690 Internship Experience. If you are currently working, you should take the course with the applied research option. If you are in your last semester, you may take the course with the team project option.",
+        "question": "How many credits are needed for the Professional Option?",
+        "expected_answer": "You need 33 credits: 27 from coursework and 6 from a project or internship.",
         "retrieval_context": [
-            "Internship Courses: Undergraduate students: • COMP690 Internship Experience The course has an applied research option for students who are currently working, and a team project option for students in their last semester of program."
+            "Professional Option: 27 credits coursework and 6 credits of Culminating Experience with Master’s Project and/or Internship (total of 33 credits)."
         ]
     },
     {
-        "question": "what are the internship course options for graduate students? ",
-        "expected_answer": "If you are a graduate student, the internship course options include: - COMP890: Internship and Career Planning - COMP891: Internship Practice - COMP892: Applied Research Internship - COMP893: Team Project Internship",
+    "question": "What is COMP 801 about?",
+    "expected_answer": "COMP 801 is about Integrated Computing Practice, and it's a required course in the program.",
+    "retrieval_context": [
+        "COMP 801 Integrated Computing Practice is a required core course in the program."
+    ]
+    },
+    {
+        "question": "Which course must students enroll in within their first nine credits?",
+        "expected_answer": "Students are required to enroll in COMP 801 Integrated Computing Practice within their first nine credits in the program.",
         "retrieval_context": [
-            "For graduate students, the internship course options include: - COMP890: Internship and Career Planning - COMP891: Internship Practice - COMP892: Applied Research Internship - COMP893: Team Project Internship"
+            "Students are required to enroll in COMP 801 within their first nine credits in the program."
         ]
     },
     {
-        "question": "Tell me more about COMP690",
-        "expected_answer": "COMP690 Internship Experience is for undergraduate students. It has an applied research option for students who are currently working, and a team project option for students in their last semester of program.",
+    "question": "Which course should students take first in the program?",
+    "expected_answer": "Students are required to take COMP 801 within their first nine credits.",
+    "retrieval_context": [
+        "Students are required to enroll in COMP 801 within their first nine credits in the program."
+    ]
+    },
+    {
+        "question": "What are the elective courses?",
+        "expected_answer": "Elective courses can be in various disciplines, including computing (COMP), computer science (CS), business and administration (ADMN), analytics and data science (DATA), and more.",
         "retrieval_context": [
-            "Undergraduate students: COMP690 Internship Experience has an applied research option for students who are currently working, and a team project option for students in their last semester of program."
+            "Elective courses can be in various disciplines, including computing (COMP), computer science (CS), business and administration (ADMN), analytics and data science (DATA), and more."
         ]
     },
     {
-        "question": "Tell me more about COMP890?",
-        "expected_answer": "COMP890 Internship and Career Planning is for graduate students. You need to take this 1 cr course after the first semester to help you plan for the internship search process. It is offered in fall and spring semesters.",
+    "question": "What is the course COMP 893: Team Project Internship for graduate students?",
+    "expected_answer": "It is for students who are in their last semester of study and need to fulfill the internship requirements.",
+    "retrieval_context": [
+        "COMP 893 Team Project Internship is one of the culminating experience courses available in the Professional Option, which requires students to complete two different courses from the list for a total of 6 credits."
+    ],
+    },
+    {
+        "question": "What are the AI and intelligent systems courses?",
+        "expected_answer": "Students choose between COMP 840 (Machine Learning Applications) or COMP 841 (Practical AI).",
         "retrieval_context": [
-            "Graduate students: COMP890: Internship and Career Planning. This is a 1 cr course you need to take after the first semester to help you plan for the internship search process. The course is offered in fall and spring semesters."
+            "Intelligent Systems:",
+            "COMP 840 Machine Learning Applications and Tools - 3 credits.",
+            "or",
+            "COMP 841 Practical Artificial Intelligence - 3 credits."
         ]
     },
     {
-        "question": "Tell me more about COMP891",
-        "expected_answer": "COMP891 Internship Practice is for graduate students. This is a variable credit 1-3 crs course that you will take when you have an external internship. You will need to register in this course for at least 1 credit to apply for CPT. The course is oJered in both fall and spring semesters, as well as during the summer.",
+        "question": "What are the software development courses?",
+        "expected_answer": "Students choose between COMP 805 (Full Stack Development) or COMP 830 (Software Development).",
         "retrieval_context": [
-            "Graduate students: COMP891: Internship Practice. This is a variable credit 1-3 crs course that you will take when you have an external internship. You will need to register in this course for at least 1 credit to apply for CPT. The course is offered in both fall and spring semesters, as well as during the summer."
+            "Development:",
+            "COMP 805 Full Stack Development - 3 credits.",
+            "or",
+            "COMP 830 Software Development - 3 credits."
         ]
     },
     {
-        "question": "Tell me more about COMP892",
-        "expected_answer": "COMP 892: Applied Research Internship is for graduate students. This is a variable credit 1-3 crs course for students who are currently working full time or part time in the tech fields. The course is offered in both fall and spring semesters, as well as during the summer.",
+        "question": "What is the Culminating Experience for the Thesis Option?",
+        "expected_answer": "Students must complete a 6-credit COMP 899 Master’s Thesis.",
         "retrieval_context": [
-            "Graduate students: COMP 892: Applied Research Internship This is a variable credit 1-3 crs course for students who are currently working full time or part time in the tech fields. The course is offered in both fall and spring semesters, as well as during the summer."
+            "Thesis Option: COMP 899 Master’s Thesis 6 credits."
+    ]
+    },
+    {
+        "question": "What is the course ID for the Thesis Option?",
+        "expected_answer": "The course ID for the Thesis Option is COMP 899 (Master's Thesis).",
+        "retrieval_context": [
+            "Thesis Option: COMP 899 Master’s Thesis - 6 credits."
         ]
     },
     {
-        "question": "Tell me more about COMP893",
-        "expected_answer": "COMP 893: Team Project Internship is for graduate students who are in their last semester of study and need to fulfill the internship requirements. You will work with other students on a collaborative project to gain practical skills and insights into the field of computing. The course is offered in fall and spring semesters.",
+        "question": "What is COMP 815 about?",
+        "expected_answer": "COMP 815 focuses on Information Security, teaching how to secure information systems.",
         "retrieval_context": [
-            "Graduate students: COMP 893: Team Project Internship The course is for students who are in their last semester of study and need to fulfill the internship requirements. The COMP893 Team Project Internship course is designed for students who want to gain practical skills and insights into the field of computing by working on collaborative projects with external stakeholders. The course is offered in fall and spring semesters."
+            "Security:",
+            "COMP 815 Information Security - 3 credits."
         ]
     },
     {
-        "question": "When may I take the internship course COMP690?",
-        "expected_answer": "You may take the internship experience course COMP690 any time you have an internship. Additionally, you can take the COMP690 applied research option if you have a part-time or full-time tech job. If you can't find an internship by the last semester of your program, you are allowed to take COMP690 with the group project option.",
+        "question": "What is COMP 885 about?",
+        "expected_answer": "COMP 885 is about Applied Cryptography, covering techniques for encrypting and securing data.",
         "retrieval_context": [
-            "For undergraduate students, you may take the internship course COMP690 any time you have an internship. Additionally, you can take the COMP690 applied research option if you have a part-time or full-time tech job. If you can't find an internship by the last semester of your program, you are allowed to take COMP690 with the group project option."
+            "Security:",
+            "COMP 885 Applied Cryptography - 3 credits."
         ]
     },
     {
-        "question": "When may I take COMP890",
-        "expected_answer": "You may take COMP890 Internship and Career Planning after you finish your first semester of study.",
+        "question": "What are the project and internship options for the Professional Option?",
+        "expected_answer": "Students must complete 6 credits from COMP 891 (Internship), COMP 893 (Team Project Internship), or COMP 898 (Master’s Project).",
         "retrieval_context": [
-            "Graduate students: COMP890: Internship and Career Planning. This is a 1 cr course you need to take after the first semester to help you plan for the internship search process. The course is offered in fall and spring semesters."
+            "Professional Option: Must complete two different courses from the following list for a total of 6 credits.",
+            "COMP 891 Internship Experience - 3 credits.",
+            "COMP 893 Team Project Internship - 3 credits.",
+            "COMP 898 Master’s Project - 3 credits."
         ]
     },
     {
-        "question": "When may I take COMP891",
-        "expected_answer": "You may take COMP891 Internship Practice when you have found an external internship. The course is offered in all semesters year around.",
+        "question": "How many elective credits do students need for the Thesis Option?",
+        "expected_answer": "Students in the Thesis Option must complete 6 credits of elective coursework.",
         "retrieval_context": [
-            "Graduate students: COMP891: Internship Practice. This is a variable credit 1-3 crs course that you will take when you have an external internship. You will need to register in this course for at least 1 credit to apply for CPT. The course is offered in both fall and spring semesters, as well as during the summer."
+            "Elective Courses:",
+            "Thesis Option - Elective Coursework - 6 credits."
         ]
     },
     {
-        "question": "When may I take COMP892",
-        "expected_answer": "You may take COMP892 Applied Research Internship if you are currently working full time or part time in the tech fields. The course is offered in all semesters year around.",
+        "question": "Which courses focus on system architecture and integration?",
+        "expected_answer": "Students can choose between COMP 835 (Secure Networking Technologies) and COMP 851 (System Integration and Architecture).",
         "retrieval_context": [
-            "Graduate students: COMP 892: Applied Research Internship This is a variable credit 1-3 crs course for students who are currently working full time or part time in the tech fields. The course is offered in both fall and spring semesters, as well as during the summer."
+            "Operations:",
+            "COMP 835 Secure Networking Technologies - 3 credits.",
+            "or",
+            "COMP 851 System Integration and Architecture - 3 credits."
         ]
     },
     {
-        "question": "When may I take COMP893",
-        "expected_answer": "You may take COMP893 Team Project Internship in your last semester of study and need to fulfill the internship requirement. The course is offered in fall and spring semesters.",
+    "question": "Can students take electives from other disciplines?",
+    "expected_answer": "Yes, electives can be from computing, computer science, business, analytics, and more.",
+    "retrieval_context": [
+        "Elective courses can be in various disciplines, including computing (COMP), computer science (CS), business and administration (ADMN), analytics and data science (DATA), and more."
+    ]
+    },
+    {
+    "question": "What is the focus of COMP 820?",
+    "expected_answer": "COMP 820 is about Database Systems and Technologies, focusing on managing databases.",
+    "retrieval_context": [
+        "COMP 820 Database Systems and Technologies is a core course that focuses on managing databases."
+    ]
+    },
+    {
+        "question": "What is COMP 835 about?",
+        "expected_answer": "COMP 835 focuses on Secure Networking Technologies, which are used to protect networks.",
         "retrieval_context": [
-            "Graduate students: COMP 893: Team Project Internship The course is for students who are in their last semester of study and need to fulfill the internship requirements. The COMP893 Team Project Internship course is designed for students who want to gain practical skills and insights into the field of computing by working on collaborative projects with external stakeholders. The course is offered in fall and spring semesters."
+            "COMP 835 Secure Networking Technologies is a required core course that covers network security principles."
         ]
     },
     {
-        "question": "What is the course name of COMP893?",
-        "expected_answer": " The course name of COMP893 is 'Team Project Internship.'",
+        "question": "What is COMP 851 about?",
+        "expected_answer": "COMP 851 is about System Integration and Architecture, covering how systems are designed and integrated.",
         "retrieval_context": [
-            "The course information section of the Fall 2024 semester course syllabus states that the name of COMP 893 is Team Project Internship."
+            "COMP 851 System Integration and Architecture is an operations-related core course covering system design and integration."
         ]
     },
     {
-        "question": "What is the course name of COMP690?",
-        "expected_answer": "The course name of COMP690 is 'Internship Experience'.",
+        "question": "What is COMP 840 about?",
+        "expected_answer": "COMP 840 covers Machine Learning Applications and Tools, teaching students about AI tools.",
         "retrieval_context": [
-            "The course information section of the Fall 2024 semester course syllabus states that the name of COMP 690 is Internship Experience."
+            "COMP 840 Machine Learning Applications and Tools is an Intelligent Systems core course."
         ]
     },
     {
-        "question": "What room is COMP893 in?",
-        "expected_answer": "The classroom of COMP893 is in Room P142 in Fall 2024 semester",
+        "question": "What is COMP 841 about?",
+        "expected_answer": "COMP 841 is about Practical Artificial Intelligence, covering real-world AI applications.",
         "retrieval_context": [
-            " In Fall 2024 semester, COMP893 is located in Room P142"
+            "COMP 841 Practical Artificial Intelligence is an Intelligent Systems core course."
         ]
     },
     {
-        "question": "What room is COMP690 in?",
-        "expected_answer": "The classroom of COMP690 is in Room P142 in Fall 2024 semester",
+        "question": "What is the focus of COMP 805?",
+        "expected_answer": "COMP 805 is about Full Stack Development, which covers building both front-end and back-end software.",
         "retrieval_context": [
-            " In Fall 2024 semester, COMP690 is located in Room P142"
+            "COMP 805 Full Stack Development is a Development core course that covers both front-end and back-end development."
         ]
     },
     {
-        "question": "What time is COMP893?",
-        "expected_answer": " COMP893 has two sections in Fall 2024: M1 Section meets on Wednesday 9:10am-12pm and M2 Section meets on Wednesday 1:10-4pm",
+        "question": "What is COMP 830 about?",
+        "expected_answer": "COMP 830 focuses on Software Development, covering techniques for building software applications.",
         "retrieval_context": [
-            " COMP893 has two sections: M1 Section meets on Wednesday 9:10am-12pm and M2 Section meets on Wednesday 1:10-4pm"
+            "COMP 830 Software Development is a Development core course that focuses on software engineering techniques."
         ]
     },
     {
-        "question": "What time is COMP690?",
-        "expected_answer": " COMP690 has two sections in Fall 2024: M2 Section meets on Wednesday 9:10am-12pm and M2 Section meets on Wednesday 1:10-4pm",
+        "question": "What are the available options for the Culminating Experience in the Professional Option?",
+        "expected_answer": "Students must complete two different courses from COMP 891 (Internship Experience), COMP 893 (Team Project Internship), or COMP 898 (Master’s Project), totaling 6 credits.",
         "retrieval_context": [
-            "COMP690 has two sections: M2 Section meets on Wednesday 9:10am-12pm and M3 Section meets on Wednesday 1:10-4pm"
+            "Professional Option: Must complete two different courses from the following list for a total of 6 credits: COMP 891 Internship Experience, COMP 893 Team Project Internship, COMP 898 Master’s Project."
         ]
     },
     {
-        "question": "Who is the instructor of COMP893?",
-        "expected_answer": " The instructor of COMP893 Team Project Internship is Professor Karen Jin",
+        "question": "What are the main course categories in the M.S. in Information Technology program?",
+        "expected_answer": "The main course categories are: Data, Operations, Intelligent Systems, Development, and Security.",
         "retrieval_context": [
-            " Professor Karen Jin is from the Department of Applied Engineering and Sciences. She is the instructor for COMP893 and COMP690. She is also the computing program internship coordinator"
+            "The M.S. in Information Technology program has core courses categorized into Data, Operations, Intelligent Systems, Development, and Security."
         ]
     },
     {
-        "question": "Who is the instructor of COMP690?",
-        "expected_answer": "The instructor of COMP690 Internship Experience is Professor Karen Jin",
+        "question": "What are the security-based course options?",
+        "expected_answer": "Students can choose between COMP 815 (Information Security) and COMP 885 (Applied Cryptography) for security coursework.",
         "retrieval_context": [
-            " Professor Karen Jin is from the Department of Applied Engineering and Sciences. She is the instructor for COMP893 and COMP690. She is also the computing program internship coordinator"
+            "Security: COMP 815 Information Security or COMP 885 Applied Cryptography."
         ]
     },
     {
-        "question": "What is Karen Jin's role?",
-        "expected_answer": " Karen Jin teaches COMP893 and COMP690. She is also the internship coordinator for the computing programs.",
+        "question": "What are the network-related course options?",
+        "expected_answer": "Students can choose between COMP 835 (Secure Networking Technologies) and COMP 851 (System Integration and Architecture) for network-related coursework.",
         "retrieval_context": [
-            " Professor Karen Jin is from the Department of Applied Engineering and Sciences. She is the instructor for COMP893 and COMP690. She is also the computing program internship coordinator"
+            "Students can select between COMP 835 Secure Networking Technologies and COMP 851 System Integration and Architecture as part of the network-related coursework."
         ]
     },
     {
-        "question": "How to contact Karen Jin?",
-        "expected_answer": "You can contact her by email Karen.Jin@unh.edu. Her office is located in Rm139, Pandora Mill building.",
+        "question": "What are the courses focused on database and data technologies?",
+        "expected_answer": "Students can choose between COMP 820 (Database Systems and Technologies) and COMP 821 (Big Data for Data Engineers).",
         "retrieval_context": [
-            " Prof. Karen Jin's office is located in Rm139, Pandora Mill building. Her email is Karen.Jin@unh.edu"
+            "Students can take COMP 820 Database Systems and Technologies or COMP 821 Big Data for Data Engineers for database and data-related coursework."
         ]
     },
     {
-        "question": "What are the instructor's office hours?",
-        "expected_answer": " Karen Jin's office hours are Monday 1-4pm and Friday 9-noon. You can also make an appointment with her to meet in person or over zoom.",
+        "question": "What are the possible courses to fulfill the 6-credit Culminating Experience in the Professional Option?",
+        "expected_answer": "Students can choose from COMP 891 (Internship Experience), COMP 893 (Team Project Internship), or COMP 898 (Master’s Project).",
         "retrieval_context": [
-            " Karen Jin's office hours are Monday 1-4pm and Friday 9-noon. She is available in person or over Zoom, and appointments can be made via email"
+            "Professional Option: Must complete two different courses from the following list for a total of 6 credits: COMP 891 Internship Experience, COMP 893 Team Project Internship, COMP 898 Master’s Project."
         ]
     },
     {
-        "question": "How do you make appointments with Karen Jin?",
-        "expected_answer": "You should email her directly and arrange these meetings in advance. Her email is Karen.Jin@unh.edu.",
+        "question": "Can students switch between the Professional and Thesis options?",
+        "expected_answer": "The catalog does not explicitly state whether students can switch between options. It is best to consult with an academic advisor.",
         "retrieval_context": [
-            " Email directly the instructor or internship coordinator Karen Jin to make an appointment. It's important to arrange these meetings in advance and provide a clear reason for the meeting. She is available in person or over Zoom, and appointments can be made via email. Her email is Karen.Jin@unh.edu"
+            "The catalog does not provide information on switching between options. Students should consult an academic advisor for guidance."
         ]
     },
     {
-        "question": "What is the course description for COMP893?",
-        "expected_answer": " The course description for COMP893 Team Project Internship is as follows: 'The internship course provides experiential learning experience through placement in team projects. This hands-on experience allows students to gain practical skills and insights into the field of computing. By working on a collaborative project with external stakeholders, they will contribute to the development of real-world information technology products, processes, or services, and understand the challenges involved in implementing technology solutions in a professional setting.'",
+        "question": "Which culminating experience is required for the Thesis Option?",
+        "expected_answer": "Students in the Thesis Option must complete COMP 899 (Master’s Thesis) for 6 credits.",
         "retrieval_context": [
-            " The course description of COMP893 is stated as 'The internship course provides experiential learning experience through placement in team projects. This hands-on experience allows students to gain practical skills and insights into the field of computing. By working on a collaborative project with external stakeholders, they will contribute to the development of real-world information technology products, processes, or services, and understand the challenges involved in implementing technology solutions in a professional setting.'"
+            "Thesis Option: COMP 899 Master’s Thesis 6 credits."
         ]
     },
     {
-        "question": "What is the course description for COMP690?",
-        "expected_answer": "The course description for COMP690 Internship Experience is as follows: 'The internship course provides experiential learning experience through placement in team projects. This hands-on experience allows students to gain practical skills and insights into the field of computing. By working on a collaborative project with external stakeholders, they will contribute to the development of real-world information technology products, processes, or services, and understand the challenges involved in implementing technology solutions in a professional setting.'",
+        "question": "Which courses focus on system architecture and integration?",
+        "expected_answer": "Students can choose between COMP 835 (Secure Networking Technologies) and COMP 851 (System Integration and Architecture).",
         "retrieval_context": [
-            "The course description for COMP690 Internship Experience is as follows: 'The internship course provides experiential learning experience through placement in team projects. This hands-on experience allows students to gain practical skills and insights into the field of computing. By working on a collaborative project with external stakeholders, they will contribute to the development of real-world information technology products, processes, or services, and understand the challenges involved in implementing technology solutions in a professional setting.'"
+            "Students can take COMP 835 Secure Networking Technologies or COMP 851 System Integration and Architecture for system architecture and integration coursework."
         ]
     },
     {
-        "question": "Student learning outcome for COMP893?",
-        "expected_answer": "The student learning outcomes for COMP893 Team Project Internship are as follows: 1. Analyze complex computing problems and identify solutions by applying principles of computing. 2. Design, implement, and evaluate computing solutions that meet IT computing requirements. 3. Communicate effectively in a variety of professional contexts. 4. Function effectively as a member or leader of a team engaged in IT activities. 5. Identify and analyze user needs in the process of developing and operating computing systems.",
+        "question": "How many elective credits do students need for the Thesis Option?",
+        "expected_answer": "Students in the Thesis Option must complete 6 credits of elective coursework.",
         "retrieval_context": [
-            "The student learning outcomes for COMP893 Team Project Internship are as follows: 1. Analyze complex computing problems and identify solutions by applying principles of computing. 2. Design, implement, and evaluate computing solutions that meet IT computing requirements. 3. Communicate effectively in a variety of professional contexts. 4. Function effectively as a member or leader of a team engaged in IT activities. 5. Identify and analyze user needs in the process of developing and operating computing systems."
+            "Thesis Option - Elective Coursework: 6 credits."
         ]
     },
     {
-        "question": "Student learning outcome for COMP690?",
-        "expected_answer": "The student learning outcomes for COMP690 Internship Experience are as follows: 1. Analyze complex computing problems and identify solutions by applying principles of computing. 2. Design, implement, and evaluate computing solutions that meet IT computing requirements. 3. Communicate effectively in a variety of professional contexts. 4. Function effectively as a member or leader of a team engaged in IT activities. 5. Identify and analyze user needs in the process of developing and operating computing systems.",
+        "question": "What is the total number of core courses a student must take in the program?",
+        "expected_answer": "Students must take five core courses, each covering different domains like data, operations, intelligent systems, development, and security.",
         "retrieval_context": [
-            "The student learning outcomes for COMP690 Internship Experience are as follows: 1. Analyze complex computing problems and identify solutions by applying principles of computing. 2. Design, implement, and evaluate computing solutions that meet IT computing requirements. 3. Communicate effectively in a variety of professional contexts. 4. Function effectively as a member or leader of a team engaged in IT activities. 5. Identify and analyze user needs in the process of developing and operating computing systems."
+            "The M.S. in Information Technology program has core courses categorized into Data, Operations, Intelligent Systems, Development, and Security."
         ]
     },
     {
-        "question": "How much of the grade is class attendance in COMP893?",
-        "expected_answer": " In Fall 2024 semester, 10% of the grade is based on class attendance",
+        "question": "Can students in the Thesis Option take an internship for credit?",
+        "expected_answer": "No, students in the Thesis Option must complete a master's thesis (COMP 899) instead of an internship.",
         "retrieval_context": [
-            " The Fall 2024 semester course syllabus states that 10% of the grade is based on class attendance"
+            "Thesis Option: COMP 899 Master’s Thesis 6 credits. There is no mention of an internship option in the Thesis track."
         ]
     },
     {
-        "question": "What components does the final grade consist of in COMP893?",
-        "expected_answer": " The final grade in Fall 2024 semester consists of four components: 10% Class Attendance of all required meetings. 60% Sprint Grade. 10% Homework and 20% Final Project Report",
+        "question": "What types of projects are included in COMP 898 Master’s Project?",
+        "expected_answer": "COMP 898 involves real-world IT projects that integrate knowledge from coursework and can be completed individually or as part of a team.",
         "retrieval_context": [
-            " The Fall 2024 semester course syllabus states that the final grade consists of four components: 10% Class Attendance of all required meetings. 60% Sprint Grade. 10% Homework and 20% Final Project Report"
-        ]
-    },
-    {
-        "question": "How is sprint grade calculated?",
-        "expected_answer": " The sprint grade in Fall 2024 semester is calculated as the Teamwork Grade multiplied by the Sprint Grade. The Teamwork Grade is based on peer evaluation for each of the three sprints, and the Sprint Grade is based on the technical aspect of the product and team project management",
-        "retrieval_context": [
-            " The Fall 2024 semester course syllabus states that The sprint grade in Fall 2024 semester is calculated as the Teamwork Grade multiplied by the sprint Grade. The Teamwork Grade is based on peer evaluation for each of the three sprints, and the Sprint Grade is based on the technical aspect of the product and team project management"
-        ]
-    },
-    {
-        "question": "What is the Credit Hour Workload Estimate?",
-        "expected_answer": " The Credit Hour Workload Estimate for COMP893 and COMP690 is a minimum of 45 hours of student academic work per credit per term",
-        "retrieval_context": [
-            " The Credit Hour Workload Estimate for COMP893 and COMP690 is a minimum of 45 hours of student academic work per credit per term"
-        ]
-    },
-    {
-        "question": "What are the attendance policies in COMP893 and COMP690?",
-        "expected_answer": " The attendance policy for COMP893 and COMP690 states that students are responsible for attending scheduled meetings and are expected to abide by the University Policy on Attendance. If a student cannot attend a scheduled meeting, they must email the instructor about the circumstances and request to be excused BEFORE the class meeting. Additionally, students need to arrange a meeting with the instructor individually to update their internship progress",
-        "retrieval_context": [
-            " The attendance policy for COMP893 and COMP690 states that students are responsible for attending scheduled meetings and are expected to abide by the University Policy on Attendance. If a student cannot attend a scheduled meeting, they must email the instructor about the circumstances and request to be excused BEFORE the class meeting. Additionally, students need to arrange a meeting with the instructor individually to update their internship progress"
-        ]
-    },
-    {
-        "question": "What do you do if you think you'll miss a meeting?",
-        "expected_answer": " If you anticipate missing a meeting, you should email the instructor about the circumstances and request to be excused for the meeting BEFORE the class meeting. It is important to communicate in advance and provide a valid reason for your absence",
-        "retrieval_context": [
-            " The course syllabus of COMP893 and COMP690 states that a student needs to email the instructor about the circumstances and request to be excused for the meeting BEFORE the class meeting. It is important to communicate in advance and provide a valid reason for any missing meetings."
-        ]
-    },
-    {
-        "question": "What is the policy on late submissions?",
-        "expected_answer": " A late submission may be granted only if you email prior to the deadline and explains and provides evidence for the circumstances that prevent you from meeting the submission requirement",
-        "retrieval_context": [
-            " The policy for late submissions in COMP893 and COMP690 is very strict and applies only in exceptional cases of student illness, accidents, or emergencies that are properly documented. A late submission may be granted only if the student emails prior to the deadline and explains and provides evidence for the circumstances that have prevented them from meeting the class requirement. Failing to comply with these rules may result in no credit for the assignment."
-        ]
-    },
-    {
-        "question": "Do I still need to take the course if I am currently working?",
-        "expected_answer": "Yes, you do. Even if you are currently working or have worked in the past, you will still need to take the Internship Experience course as a degree requirement. However, you don't need to take another internship position if you are currently working in the field. You may use the applied research option of COMP690, or COMP892 to fulfill the internship requirements.",
-        "retrieval_context": [
-            "Yes, you do. Even if you are currently working or have worked in the past, you will still need to take the Internship Experience course as a degree requirement. However, you don't need to take another internship position if you are currently working in the field. You may use the applied research option of COMP690 for undergrad students, or COMP892 for graduate students to fulfill the internship requirements."
-        ]
-    },
-    {
-        "question": "I did an internship last summer. Can I use that to cover the internship requirements?",
-        "expected_answer": "No, a past internship completed cannot be used to fulfill the requirements for the course. The internship position and required hours must be completed while you are registered in the Internship Experience course.",
-        "retrieval_context": [
-            "No, a past internship completed cannot be used to fulfill the requirements for the course. The internship position and required hours must be completed while you are registered in the Internship Experience course."
-        ]
-    },
-    {
-        "question": "How to register for Internship Courses?",
-        "expected_answer": "You need to get permission from the internship course instructor. For more details, students may contact Prof. Karen Jin, the internship coordinator.",
-        "retrieval_context": [
-            "Students can register for internship courses by obtaining the instructor's permission. They need to email the faculty internship coordinator or the course instructor to register for the course. For more details, students may contact Prof. Karen Jin the internship coordinator."
-        ]
-    },
-    {
-        "question": "What requirements do you need to fulfill to earn the credit?",
-        "expected_answer": "To earn credit for the internship course, you need to fulfill the following requirements: - Attend every scheduled class meeting - Submit weekly logs - Complete a final internship report - Give progress presentations during the class Additionally, you must meet the specific course syllabus requirements and complete the necessary hours at your internship based on your enrolled credit hours.",
-        "retrieval_context": [
-            "To earn credit for the internship course, you need to fulfill the following requirements: - Attend every scheduled class meeting - Submit weekly logs - Complete a final internship report - Give progress presentations during the class Additionally, you must meet the specific course syllabus requirements and complete the necessary hours at your internship based on your enrolled credit hours."
-        ]
-    },
-    {
-        "question": "What are the steps for registering your internship experience on handshake?",
-        "expected_answer": "To register your internship experience on Handshake, follow these steps: 1. Login to Handshake. 2. On the top right corner, under Career Center, go to Experiences. 3. Click on 'Request an Experience' and fill out the form. 4. Ensure that your internship experience is approved by both your site supervisor and your course instructor.",
-        "retrieval_context": [
-            " To register your internship experience on Handshake, follow these steps: 1. Login to Handshake. 2. On the top right corner, under Career Center, go to Experiences. 3. Click on 'Request an Experience' and fill out the form. 4. Ensure that your internship experience is approved by both your site supervisor and your course instructor."
-        ]
-    },
-    {
-        "question": "Do I need to write weekly logs every week?",
-        "expected_answer": "Yes, you need to write weekly logs every week during your internship until you complete the required hours for the credit. For undergraduate students, it's 150 hours for 4 credits of COMP690. For graduate students, the credit hour is roughly equal to 40 hours of internship work based on the number of credit hours you are enrolled in. After reaching the total hours required, it's recommended to continue with the weekly logs, but you don't need to submit logs for weeks you have not worked, like during a break.",
-        "retrieval_context": [
-            "Yes, you need to write weekly logs every week during your internship until you complete the required hours for the credit. For undergraduate students, it's 150 hours for 4 credits of COMP690. For graduate students, the credit hour is roughly equal to 40 hours of internship work based on the number of credit hours you are enrolled in. After reaching the total hours required, it's recommended to continue with the weekly logs, but you don't need to submit logs for weeks you have not worked, like during a break."
-        ]
-    },
-    {
-        "question": "How many hours do I need to log?",
-        "expected_answer": "You need to log 150 hours if you are taking COMP690. For graduate students, a credit hour is equal to 40 hours of internship work. For example, if you are enrolled in 3 credit hours of the Internship Experience class, then you must complete 120 hours of internship work.",
-        "retrieval_context": [
-            "For undergraduate students, you need to complete 150 hours for 4 credits of COMP690. For graduate students, a credit hour is roughly to 40 hours of internship work. For example, if you are enrolled in 3 credit hours of the Internship Experience class, then you must complete 120 hours of internship work."
-        ]
-    },
-    {
-        "question": "Can I start my internship position before the Internship Experience course starts?",
-        "expected_answer": "Yes, it is permissible to start your internship position before the Internship Experience course starts. However, you can only count up to 20% of the total internship hours required towards the course if you complete the remaining hours during the same semester.",
-        "retrieval_context": [
-            "It is permissible to start your internship position before the Internship Experience course starts. However, you can only count up to 20% of the total internship hours required towards the course if you complete the remaining hours during the same semester."
-        ]
-    },
-    {
-        "question": "How many hours I can count if I start my internship work before starting the course?",
-        "expected_answer": "you can only count up to 20% of the total internship hours required towards the course if you complete the remaining hours during the same semester.",
-        "retrieval_context": [
-            "It is permissible to start your internship position before the Internship Experience course starts. However, you can only count up to 20% of the total internship hours required towards the course if you complete the remaining hours during the same semester."
-        ]
-    },
-    {
-        "question": "I just got an internship offer but the semester has already started, what should I do?",
-        "expected_answer": "If you receive an internship offer after the semester has already started, you should contact the faculty internship coordinator, Professor Karen Jin, and inform her of the situation. Depending on the timing of your offer, you may be allowed to late add into the internship course or arrange with the employer for a later start date.",
-        "retrieval_context": [
-            "If you receive an internship offer after the semester has already started, you should contact the faculty internship coordinator, Professor Karen Jin, and inform her of the situation. Depending on the timing of your offer, you may be allowed to late add into the internship course or arrange with the employer for a later start date."
-        ]
-    },
-    {
-        "question": "How do I contact CaPS office.",
-        "expected_answer": "CaPS office has a website is https://manchester.unh.edu/careers/career-professional-success. You can also reach them by email unhm.career@unh.edu and by phone (603) 641-4394",
-        "retrieval_context": [
-            "The website for the CaPS office is https://manchester.unh.edu/careers/career-professional-success. Phone: (603) 641-4394 Email: unhm.career@unh.edu"
-        ]
-    },
-    {
-        "question": "what is the oiss' website?",
-        "expected_answer": "The website for the Office of International Students and Scholars (OISS) is https://www.unh.edu/global/international-students-scholars. You may also email them at oiss@unh.edu",
-        "retrieval_context": [
-            "The website for the Office of International Students and Scholars (OISS) is https://www.unh.edu/global/international-students-scholars Their email is oiss@unh.edu"
+            "COMP 898 Master’s Project is part of the Culminating Experience in the Professional Option and involves real-world IT projects."
         ]
     }
+]
     
 ]
 # Function to send a question to the chatbot and retrieve its response
