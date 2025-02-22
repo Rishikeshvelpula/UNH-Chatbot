@@ -1,1 +1,14 @@
-[]
+[
+    {
+        "user": "what is comp893",
+        "assistant": "COMP 893, titled Team Project Internship, is a course designed for students to engage in a team-based project in a real-world professional setting. This course allows students to apply their academic knowledge to practical challenges, enhancing their skills in teamwork and project management. It's a 3-credit course and is part of the culminating experience options for the M.S. in Information Technology program under the Professional Option. If you need more details or have specific questions about enrolling in COMP 893, feel free to ask!"
+    },
+    {
+        "user": "what is the professional option for completing master in it program",
+        "assistant": "The Professional Option for completing the Master's in Information Technology program at UNH involves completing 27 credits of coursework along with 6 credits of a Culminating Experience. This experience can be fulfilled through a Master\u2019s Project (COMP 898) and/or an Internship (COMP 891 or COMP 893). This option totals 33 credits. It's designed to provide practical, hands-on experience in real-world settings, enhancing your professional skills and readiness. If you have any more questions about the courses or the registration process, feel free to ask!"
+    },
+    {
+        "user": "what is the thesis option for completing master in it program",
+        "assistant": "The Thesis Option for completing the Master's in Information Technology at UNH requires you to complete 24 credits of coursework and a 6-credit Master's Thesis (COMP 899), totaling 30 credits. This option focuses on in-depth research under faculty supervision, culminating in a thesis that contributes to the field of information technology. If you have any specific questions about the thesis process or need guidance on how to get started, feel free to ask!"
+    }
+]
