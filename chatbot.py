@@ -1,8 +1,8 @@
 """
 
 File: chatbot.py
-Original Authors: UNHM Fall2024 Team Gulliver
-Date: 02-16-2025
+Original Authors: UNHM Spring2025 TeamVelocity
+Date: 25-02-2025
 
 """
 
