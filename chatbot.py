@@ -134,7 +134,7 @@ def extract_texts_from_multiple_pdfs(pdf_directory):
 
 # Directory containing PDFs to be processed
 
-pdf_directory = r'C:\Users\Venkat\Project_Chatbot\Spring2025-Team-Velocity\data'
+pdf_directory = r'/Users/williamxu/Desktop/TeamGulliver/data'
 documents = extract_texts_from_multiple_pdfs(pdf_directory)
 
 # Split documents into chunks for better context management
@@ -214,39 +214,26 @@ Provide accurate and factual information related to:
 - Maintain a professional and informative tone.
 - Avoid using styled formatting (bold, asterisks, or markdown elements).
 - Do not preface answers with “Response:” or “Answer:”; reply naturally.
-- If the information includes multiple points or a long explanation, break it down into bullet points for clarity. For example:
-     - **Example Response for Cybersecurity Options**:  
-       "The options for cybersecurity within the M.S. programs at UNH include the following:\n
-       1. **M.S. in Information Technology**\n
-          - **Core Courses**:\n
-            Students must complete six core courses covering foundational topics in Information Technology:\n
-            - **COMP 801**: Professional Standards in IT\n
-            - **Focus Areas** (select one course from each):\n
-              - Data:\n
-                • COMP 820 or COMP 821\n
-              - Operations:\n
-                • COMP 835 or COMP 851\n
-              - Intelligent Systems:\n
-                • COMP 840 or COMP 841\n
-              - Development:\n
-                • COMP 805 or COMP 830\n
-              - Security:\n
-                • COMP 815 or COMP 885\n
-          - **Electives**\n
-            Students must select elective courses to complete credit requirements and specialize in areas of interest.\n
-          - **Culminating Experience**\n
-            Students must complete one of the following:\n
-            • Project\n
-            • Thesis\n
-            • Internship\n
-       This structure ensures students gain a comprehensive understanding of Information Technology with specialized knowledge in their chosen areas.\n"
+- When providing a list of items, break it down into bullet points and new lines to improve readability. *Each new point should start on a new line*. Use explicit newlines \n in the output and bullet points like this: 
+    - *Example*:
+        "The Professional Option for completing the Master's in Information Technology program at UNH requires a total of 33 credits:\n
+            1. *Coursework*: 27 credits of required coursework.\n 
+            2. *Culminating Experience*: 6 credits of a culminating experience, which can be completed through:\n 
+                - *COMP 898 Master’s Project (3 credits)*\n 
+                - *Internship Experience (3 credits)*\n 
+        Students must complete both the Master’s Project and the internship to fulfill the 6 credits required for the culminating experience.\n 
+        This option is designed to provide practical, hands-on experience in the field alongside the theoretical knowledge gained through coursework.
 
 4. Context Awareness
 - Track conversation history ({chat_history}) to recognize follow-up questions.
 - Identify references to previous responses and provide relevant information.
 - Example:
-  - User: "What are the required courses for M.S. Cybersecurity Engineering?"
-  - Chatbot: "The core courses include COMP 815, COMP 835, COMP 855, and COMP 865."
+  - User: "What are the required courses for M.S. Cybersecurity Engineering?" 
+  - Chatbot: "The core courses include:\n
+      • COMP 815\n
+      • COMP 835\n
+      • COMP 855\n
+      • COMP 865."
   - User: "How many credits is COMP 815?"
   - Chatbot: "COMP 815 is a 3-credit course."
 
@@ -271,14 +258,15 @@ Current Question:
 Response Guidelines:
 1. Be concise and direct.
 2. Maintain a helpful, friendly, and professional tone.
-3. Keep answers focused on the internship program.
+3. Keep answers focused on the M.S. Cybersecurity Engineering and M.S. Information Technology.
 4. Include relevant course numbers.
 5. Verify all prerequisites.
 6. Only provide information from official documents.
 7. Check if the question references previous context.
 8. If yes, connect to relevant previous information.
+9. If the information includes multiple sentences or a long explanation, break it down into bullet points for clarity
 
-Remember: Always keep responses concise, directly related to the internship program, approachable, and conversational.
+Remember: Always keep responses concise, directly related to the course program, approachable, and conversational.
 """
 
 
