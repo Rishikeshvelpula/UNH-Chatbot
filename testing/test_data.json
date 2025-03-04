@@ -1,5 +1,239 @@
 [
     {
+        "question": "When does the International Graduate Orientation begin?",
+        "answer": "The orientation begins on Monday, August 18, 2025.",
+        "source": "ORENTATION.pdf"
+    },
+    {
+        "question": "Is in-person attendance required for orientation?",
+        "answer": "Yes, in-person attendance is mandatory.",
+        "source": "ORENTATION.pdf"
+    },
+    {
+        "question": "What is the duration of the International Graduate Orientation?",
+        "answer": "It runs from August 18, 2025, to August 22, 2025.",
+        "source": "ORENTATION.pdf" 
+    },
+    {
+        "question": "What should students bring on the first day of orientation?",
+        "answer": "A laptop computer is required, while cell phones and tablets can be used in some cases.",
+        "source": "ORENTATION.pdf"
+    },
+    {
+        "question": "Why is orientation important for new students?",
+        "answer": "Orientation provides essential information, resources, and opportunities to meet faculty, staff, and peers.",
+        "source": "ORENTATION.pdf"
+    },
+    {
+        "question": "When should students arrive in New Hampshire?",
+        "answer": "Students are encouraged to arrive a few days before August 18, 2025, to adjust to the new time zone and settle in.",
+        "source": "ORENTATION.pdf"
+    },
+    {
+        "question": "What is the nearest international airport to UNH Manchester?",
+        "answer": "Logan International Airport (BOS) in Boston, Massachusetts.",
+        "source": "ORENTATION.pdf"
+    },
+    {
+        "question": "How can students travel from Logan International Airport to New Hampshire?",
+        "answer": "They can take the Boston Express or Concord Coach bus services, which cost around $25.",
+        "source": "ORENTATION.pdf"
+    },
+    {
+        "question": "What should students carry in their carry-on bag when traveling?",
+        "answer": "Passport, F-1 visa, I-20 form, SEVIS receipt, admission letter, contact details of OISS, and cash/traveler’s checks.",
+        "source": "ORENTATION.pdf"
+    },
+    {
+        "question": "What does OISS stand for?",
+        "answer": "Office of International Students & Scholars.",
+        "source": "ORENTATION.pdf"
+    },
+    {
+        "question": "Where is OISS located?",
+        "answer": "It is located on the UNH Durham campus.",
+        "source": "ORENTATION.pdf"
+    },
+    {
+        "question": "Do international students need to check in before orientation?",
+        "answer": "No, the OISS immigration check-in will take place during orientation.",
+        "source": "ORENTATION.pdf"
+    },
+    {
+        "question": "What issues does OISS assist with?",
+        "answer": "Immigration advising, including I-20, visa, and U.S. employment questions.",
+        "source": "ORENTATION.pdf"
+    },
+    {
+        "question": "What immunizations are required for UNH students?",
+        "answer": "MMR, Meningococcal ACWY, Tdap, and Chicken Pox (Varicella).",
+        "source": "ORENTATION.pdf"
+    },
+    {
+        "question": "Do graduate students need a physical exam?",
+        "answer": "No, a physical exam is not required for graduate students.",
+        "source": "ORENTATION.pdf"
+    },
+    {
+        "question": "What is the tuberculosis (TB) requirement for students?",
+        "answer": "Students must complete TB testing before arrival.",
+        "source": "ORENTATION.pdf"
+    },
+    {
+        "question": "Do international students need to buy health insurance?",
+        "answer": "Yes, F-1 students must purchase health insurance through UNH Student Health Benefits Plan (SHBP).",
+        "source": "ORENTATION.pdf"
+    },
+    {
+        "question": "How many credit hours must international graduate students enroll in per semester?",
+        "answer": "A minimum of 9 credit hours.",
+        "source": "ORENTATION.pdf"
+    },
+    {
+        "question": "When are tuition bills posted?",
+        "answer": "Spring tuition bills are posted on August 10th and are due September 1st.",
+        "source": "ORENTATION.pdf"
+    },
+    {
+        "question": "What happens if students fail to pay their tuition on time?",
+        "answer": "A late fee of 2% or $100 (whichever is lower) will be charged monthly.",
+        "source": "ORENTATION.pdf"
+    },
+    {
+        "question": "Where can students view their tuition bill?",
+        "answer": "Students can view their bill on WebCat under the Billing section.",
+        "source": "ORENTATION.pdf"
+    },
+    {
+        "question": "Does UNH Manchester offer on-campus housing?",
+        "answer": "No, students must rent apartments off-campus.",
+        "source": "ORENTATION.pdf"
+    },
+    {
+        "question": "What should students check before signing a lease?",
+        "answer": "They should check the apartment’s condition, compliance certificate, online reviews, and lease terms.",
+        "source": "ORENTATION.pdf"
+    },
+    {
+        "question": "What is a security deposit?",
+        "answer": "An amount paid upfront to cover potential property damage or cleaning costs.",
+        "source": "ORENTATION.pdf"
+    },
+    {
+        "question": "What is renters’ insurance?",
+        "answer": "Insurance that protects tenants from financial loss due to damage or theft of personal property.",
+        "source": "ORENTATION.pdf"
+    },
+    {
+        "question": "What are some recommended apartment complexes near UNH Manchester?",
+        "answer": "Colonial Village Apartments, Greenview Apartments, Halstead Countryside, The Lofts at Millwest, and The Residences at Manchester Place.",
+        "source": "ORENTATION.pdf"
+    },
+    {
+        "question": "What is the suggested amount of money students should bring upon arrival?",
+        "answer": "Students should bring around $500 for incidental expenses, with $100 in cash.",
+        "source": "ORENTATION.pdf"
+    },
+    {
+        "question": "What is the UNH Student Health Benefits Plan (SHBP)?",
+        "answer": "A mandatory health insurance plan for F-1 students to cover medical expenses in the U.S.",
+        "source": "ORENTATION.pdf"
+    },
+    {
+        "question": "What services does the Technology Help Desk provide?",
+        "answer": "They assist with claiming USNH accounts, email access, and troubleshooting technical issues.",
+        "source": "ORENTATION.pdf"
+    },
+    {
+        "question": "What is the recommended hardware specification for a laptop at UNH?",
+        "answer": "Intel Core i7 processor, 16GB RAM, 512+ GB SSD, Wi-Fi 6 capability.",
+        "source": "ORENTATION.pdf"
+    },
+    {
+        "question": "Are students allowed to work while studying in the U.S.?",
+        "answer": "Yes, but employment opportunities are limited, and students should not expect to support themselves financially.",
+        "source": "ORENTATION.pdf"
+    },
+    
+    {
+        "question": "How can students contact OISS?",
+        "answer": "Students can contact OISS at (603) 826-1288 or via email at oiss@unh.edu.",
+        "source": "ORENTATION.pdf"
+    },
+    {
+        "question": "Does OISS assist with housing and financial aid?",
+        "answer": "No, OISS does not provide housing or financial aid assistance. They focus on immigration and visa matters.",
+        "source": "ORENTATION.pdf"
+    },
+    {
+        "question": "Do students need to check in with OISS before orientation?",
+        "answer": "No, the OISS immigration check-in will take place during orientation.",
+        "source": "ORENTATION.pdf"
+    },
+    {
+        "question": "Can OISS help students with employment-related visa questions?",
+        "answer": "Yes, OISS provides guidance on work authorization and employment-related visa matters.",
+        "source": "ORENTATION.pdf"
+    },
+    {
+        "question": "What should students do if they have visa-related questions?",
+        "answer": "All visa-related questions should be directed to OISS, not Admissions or the Graduate School.",
+        "source": "ORENTATION.pdf"
+    },
+    {
+        "question": "When does OISS hold office hours at UNH Manchester?",
+        "answer": "OISS holds monthly office hours at UNH Manchester during the fall and spring semesters.",
+        "source": "ORENTATION.pdf"
+    },
+    {
+        "question": "What topics should students NOT ask OISS about?",
+        "answer": "OISS does not assist with course registration, housing, or financial aid matters.",
+        "source": "ORENTATION.pdf"
+    },
+    {
+        "question": "What is the tuition payment deadline for Fall 2025?",
+        "answer": "The tuition payment deadline is September 1, 2025.",
+        "source": "ORENTATION.pdf"
+    },
+    {
+        "question": "How can students view their tuition bill?",
+        "answer": "Students can view their tuition bill by logging into WebCat and selecting the Billing section.",
+        "source": "ORENTATION.pdf"
+    },
+    
+    {
+        "question": "How often are late fees charged for unpaid tuition?",
+        "answer": "Late fees are charged on the 10th of every month and due on the 1st of the following month.",
+        "source": "ORENTATION.pdf"
+    },
+    {
+        "question": "What happens if a scholarship has not been applied to a student’s tuition bill?",
+        "answer": "Students should pay the tuition bill, deducting the $1,000 scholarship award, before the deadline.",
+        "source": "ORENTATION.pdf"
+    },
+    {
+        "question": "Does UNH send paper tuition bills through the mail?",
+        "answer": "No, tuition bills are posted online to students' WebCat accounts.",
+        "source": "ORENTATION.pdf"
+    },
+    {
+        "question": "How can students pay their tuition bill?",
+        "answer": "Students can pay their tuition online through the UNH billing and payment system in WebCat.",
+        "source": "ORENTATION.pdf"
+    },
+   
+    {
+        "question": "Who should students contact for tuition and billing-related questions?",
+        "answer": "Students should contact Student Accounts at (603) 641-4137 or Student.Accounts@unh.edu.",
+        "source": "ORENTATION.pdf"
+    },
+    {
+        "question": "What payment options are available for tuition?",
+        "answer": "Students can view billing statements, enroll in payment plans, and make payments through the online system.",
+        "source": "ORENTATION.pdf"
+    },
+   
+    {
         "question": "What are the two options for completing the M.S in Information Technology?",
         "answer": "The program has two options: the Professional Option (33 credits) and the Thesis Option (30 credits).",
         "source": "CIM-updated.pdf"
