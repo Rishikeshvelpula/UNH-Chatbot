@@ -309,6 +309,55 @@ test_cases = [
         "retrieval_context": [
             "COMP 898 Master’s Project is part of the Culminating Experience in the Professional Option and involves real-world IT projects."
         ]
+    },
+    {
+        "question": "What are the two options for completing the orientation program?",
+        "expected_answer": "The orientation program offers two options: the In-Person Option and the Online Option.",
+        "retrieval_context": [
+        "The orientation program provides two options for completion: an In-Person Option and an Online Option, depending on your preference and availability."
+    ]
+    },
+    {
+        "question": "What should I bring for the In-Person Orientation?",
+        "expected_answer": "For the In-Person Orientation, bring a government-issued ID, your student ID (if available), and any necessary documents for registration or health forms.",
+        "retrieval_context": [
+        "For the In-Person Orientation, bring your government-issued ID, student ID (if available), and any other required documents like registration paperwork or health forms."
+    ]
+    },
+    {
+        "question": "How can I register for the Online Orientation?",
+        "expected_answer": "To register for the Online Orientation, visit the orientation registration portal on the university website and follow the instructions provided.",
+        "retrieval_context": [
+        "To register for the Online Orientation, visit the registration portal on the university website and complete the required steps."
+    ]
+    },
+    {
+        "question": "When does the International Graduate Orientation begin?",
+        "expected_answer": "The orientation begins on Monday, August 18, 2025.",
+        "retrieval_context": [
+        "The orientation begins on Monday, August 18, 2025."
+    ]
+    },
+    {
+        "question": "Is in-person attendance required for orientation?",
+        "expected_answer": "Yes, in-person attendance is mandatory.",
+        "retrieval_context": [
+        "Yes, in-person attendance is mandatory for the orientation program."
+    ]
+    },
+    {
+        "question": "What is the duration of the International Graduate Orientation?",
+        "expected_answer": "It runs from August 18, 2025, to August 22, 2025.",
+        "retrieval_context": [
+      "The orientation runs from August 18, 2025, to August 22, 2025."
+    ]
+    },
+    {
+        "question": "What should students bring on the first day of orientation?",
+        "expected_answer": "A laptop computer is required, while cell phones and tablets can be used in some cases.",
+        "retrieval_context": [
+        "Students are required to bring a laptop computer on the first day. Cell phones and tablets can be used in some cases."
+    ]
     }
 ]
     
