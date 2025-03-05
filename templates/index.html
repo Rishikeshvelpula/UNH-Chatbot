@@ -483,7 +483,8 @@ Date: 02/19/2025
             messageContent.classList.add('message-content');
     
             const textSpan = document.createElement('span');
-            textSpan.textContent = content;
+            //textSpan.textContent = content;
+            textSpan.innerHTML = isUser ? content : content.replace(/\n/g, "<br>");
             messageContent.appendChild(textSpan);
     
             if (isUser) {
@@ -692,6 +693,7 @@ Date: 02/19/2025
     
                     if (response.ok) {
                         const data = await response.json();
+                        console.log("AI report back:", data.response);
                         addMessage(data.response, false);
                     } else {
                         addMessage('Error: Unable to get a response.', false);
@@ -755,6 +757,7 @@ Date: 02/19/2025
 
                     if (response.ok) {
                         const data = await response.json();
+                        console.log("AI report back:", data.response);
                         addMessage(data.response, false);
                     } else {
                         addMessage("Error: Unable to get a response.", false);

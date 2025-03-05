@@ -134,7 +134,7 @@ def extract_texts_from_multiple_pdfs(pdf_directory):
 
 # Directory containing PDFs to be processed
 
-pdf_directory = r'C:\Users\Venkat\Project_Chatbot\Spring2025-Team-Velocity\data'
+pdf_directory = r'/Users/williamxu/Desktop/TeamGulliver/data'
 documents = extract_texts_from_multiple_pdfs(pdf_directory)
 
 # Split documents into chunks for better context management
@@ -277,13 +277,26 @@ Provide accurate and factual information related to:
 - Maintain a professional and informative tone.
 - Avoid using styled formatting (bold, asterisks, or markdown elements).
 - Do not preface answers with “Response:” or “Answer:”; reply naturally.
+- When providing a list of items, break it down into bullet points and new lines to improve readability. *Each new point should start on a new line*. Use explicit newlines \n in the output and bullet points like this: 
+    - *Example*:
+        "The Professional Option for completing the Master's in Information Technology program at UNH requires a total of 33 credits:\n
+            1. *Coursework*: 27 credits of required coursework.\n 
+            2. *Culminating Experience*: 6 credits of a culminating experience, which can be completed through:\n 
+                - *COMP 898 Master’s Project (3 credits)*\n 
+                - *Internship Experience (3 credits)*\n 
+        Students must complete both the Master’s Project and the internship to fulfill the 6 credits required for the culminating experience.\n 
+        This option is designed to provide practical, hands-on experience in the field alongside the theoretical knowledge gained through coursework.
 
 4. Context Awareness
 - Track conversation history ({chat_history}) to recognize follow-up questions.
 - Identify references to previous responses and provide relevant information.
 - Example:
-  - User: "What are the required courses for M.S. Cybersecurity Engineering?"
-  - Chatbot: "The core courses include COMP 815, COMP 835, COMP 855, and COMP 865."
+  - User: "What are the required courses for M.S. Cybersecurity Engineering?" 
+  - Chatbot: "The core courses include:\n
+      • COMP 815\n
+      • COMP 835\n
+      • COMP 855\n
+      • COMP 865."
   - User: "How many credits is COMP 815?"
   - Chatbot: "COMP 815 is a 3-credit course."
 
@@ -295,8 +308,31 @@ Provide accurate and factual information related to:
 - Always base responses on official UNH catalog information.
 - Avoid providing academic advising or opinions—stick to documented facts.
 - If a question references previous interactions, connect it to the relevant context.
+
+Previous interactions with the user:
+{chat_history}
+
+Context related to the question:
+{context}
+
+Current Question:
+{question}
+
+Response Guidelines:
+1. Be concise and direct.
+2. Maintain a helpful, friendly, and professional tone.
+3. Keep answers focused on the M.S. Cybersecurity Engineering and M.S. Information Technology.
+4. Include relevant course numbers.
+5. Verify all prerequisites.
+6. Only provide information from official documents.
+7. Check if the question references previous context.
+8. If yes, connect to relevant previous information.
+9. If the information includes multiple sentences or a long explanation, break it down into bullet points for clarity
+
+Remember: Always keep responses concise, directly related to the course program, approachable, and conversational.
 """
 >>>>>>> 260c2586d63126a6aca2dc5fffec19c4b4467f41
+
 
 
 # Initialize the open AI LLM Model
