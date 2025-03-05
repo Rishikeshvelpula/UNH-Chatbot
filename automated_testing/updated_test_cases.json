@@ -1,5 +1,85 @@
 [
   {
+    "question": "What are the two options for completing the orientation program?",
+    "expected_answer": "The orientation program offers two options: the In-Person Option and the Online Option.",
+    "retrieval_context": [
+        "The orientation program provides two options for completion: an In-Person Option and an Online Option, depending on your preference and availability."
+    ],
+    "actual_answer": "The orientation program at UNH offers two options for participation:\n\n1. **In-Person Option**: This option allows students to attend the orientation sessions in person, providing a more interactive and engaging experience.\n\n2. **Online Option**: For those who are unable to attend in person, the online option offers virtual orientation sessions that can be accessed from anywhere, allowing flexibility in participation.\n\nBoth options are designed to introduce students to the university and its resources, so you can choose whichever suits your schedule and preference.",
+    "relevancy_reason": "The score is 1.00 because the response directly and clearly addresses the question by describing the two orientation options without introducing irrelevant information.",
+    "faithfulness_reason": "The score is 1.00 because the response accurately reflects the retrieval context and matches the provided information."
+},
+{
+    "question": "What should I bring for the In-Person Orientation?",
+    "expected_answer": "For the In-Person Orientation, bring a government-issued ID, your student ID (if available), and any necessary documents for registration or health forms.",
+    "retrieval_context": [
+        "For the In-Person Orientation, bring your government-issued ID, student ID (if available), and any other required documents like registration paperwork or health forms."
+    ],
+    "actual_answer": "For the In-Person Orientation at UNH, make sure to bring the following items:\n\n1. **Government-issued ID**: Required for identity verification.\n2. **Student ID** (if available): If you've already received your student ID, bring it with you.\n3. **Registration and Health Forms**: If applicable, any forms required for registration or health purposes.\n\nIt’s a good idea to check the official orientation website for any additional required items. Let me know if you have any questions about the orientation process!",
+    "relevancy_reason": "The score is 1.00 because the response accurately addresses the question by listing the items to bring for the In-Person Orientation.",
+    "faithfulness_reason": "The score is 1.00 because the response accurately reflects the retrieval context with no contradictions."
+},
+{
+    "question": "How can I register for the Online Orientation?",
+    "expected_answer": "To register for the Online Orientation, visit the orientation registration portal on the university website and follow the instructions provided.",
+    "retrieval_context": [
+        "To register for the Online Orientation, visit the registration portal on the university website and complete the required steps."
+    ],
+    "actual_answer": "To register for the Online Orientation at UNH, you can visit the orientation registration portal on the university's website. There, you'll be able to follow the step-by-step instructions to complete your registration and gain access to the online materials and sessions. Make sure to complete the registration before the orientation starts to ensure your participation. Let me know if you need help with the registration process!",
+    "relevancy_reason": "The score is 1.00 because the response addresses the question directly, providing clear instructions on how to register for the Online Orientation.",
+    "faithfulness_reason": "The score is 1.00 because the response is consistent with the retrieval context and doesn't contradict it."
+},
+{
+    "question": "When does the International Graduate Orientation begin?",
+    "expected_answer": "The orientation begins on Monday, August 18, 2025.",
+    "retrieval_context": [
+      "The orientation begins on Monday, August 18, 2025."
+    ],
+    "actual_answer": "The International Graduate Orientation begins on Monday, August 18, 2025.",
+    "relevancy_reason": "The score is 1.00 because the response directly answers the question with the exact date.",
+    "faithfulness_reason": "The score is 1.00 because the response accurately reflects the provided context."
+  },
+  {
+    "question": "Is in-person attendance required for orientation?",
+    "expected_answer": "Yes, in-person attendance is mandatory.",
+    "retrieval_context": [
+      "Yes, in-person attendance is mandatory for the orientation program."
+    ],
+    "actual_answer": "Yes, in-person attendance is mandatory for the orientation program.",
+    "relevancy_reason": "The score is 1.00 because the response directly addresses the question without introducing irrelevant information.",
+    "faithfulness_reason": "The score is 1.00 because the response accurately reflects the retrieval context."
+  },
+  {
+    "question": "What is the duration of the International Graduate Orientation?",
+    "expected_answer": "It runs from August 18, 2025, to August 22, 2025.",
+    "retrieval_context": [
+      "The orientation runs from August 18, 2025, to August 22, 2025."
+    ],
+    "actual_answer": "The International Graduate Orientation runs from August 18, 2025, to August 22, 2025.",
+    "relevancy_reason": "The score is 1.00 because the response clearly answers the question with the exact date range.",
+    "faithfulness_reason": "The score is 1.00 because the response faithfully reflects the provided context."
+  },
+  {
+    "question": "What should students bring on the first day of orientation?",
+    "expected_answer": "A laptop computer is required, while cell phones and tablets can be used in some cases.",
+    "retrieval_context": [
+      "Students are required to bring a laptop computer on the first day. Cell phones and tablets can be used in some cases."
+    ],
+    "actual_answer": "Students are required to bring a laptop computer on the first day of orientation. Cell phones and tablets can be used in some cases.",
+    "relevancy_reason": "The score is 1.00 because the response directly answers the question by specifying the items students need to bring.",
+    "faithfulness_reason": "The score is 1.00 because the response accurately reflects the provided context."
+  },
+  {
+    "question": "Why is orientation important for new students?",
+    "expected_answer": "Orientation provides essential information, resources, and opportunities to meet faculty, staff, and peers.",
+    "retrieval_context": [
+      "Orientation provides essential information, resources, and opportunities to meet faculty, staff, and peers."
+    ],
+    "actual_answer": "Orientation is important for new students because it provides essential information, resources, and opportunities to meet faculty, staff, and peers.",
+    "relevancy_reason": "The score is 1.00 because the response directly addresses the importance of orientation without adding irrelevant details.",
+    "faithfulness_reason": "The score is 1.00 because the response faithfully reflects the information provided."
+  },
+{
       "question": "What are the two options for completing the M.S in Information Technology?",
       "expected_answer": "The program has two options: the Professional Option (33 credits) and the Thesis Option (30 credits).",
       "retrieval_context": [
