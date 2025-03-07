@@ -68,7 +68,7 @@ test_cases = [
     "question": "Which course should students take first in the program?",
     "expected_answer": "Students are required to take COMP 801 within their first nine credits.",
     "retrieval_context": [
-        "Students are required to enroll in COMP 801 within their first nine credits in the program."
+        "Students are required to enroll in COMP 801 within their first nine credits in the program, they can refer to this link 'https://catalog.unh.edu/programs/#filter=.filter_37 '"
     ]
     },
     {
@@ -358,7 +358,343 @@ test_cases = [
         "retrieval_context": [
         "Students are required to bring a laptop computer on the first day. Cell phones and tablets can be used in some cases."
     ]
-    }
+    },
+    {
+    "question": "Why is orientation important for new students?",
+    "expected_answer": "Orientation provides essential information, resources, and opportunities to meet faculty, staff, and peers.",
+    "retrieval_context": [
+        "Orientation will provide you with important information, resources, and opportunities to meet faculty, staff, and fellow students."
+    ]
+},
+{
+    "question": "When should students arrive in New Hampshire?",
+    "expected_answer": "Students are encouraged to arrive a few days before August 18, 2025, to adjust to the new time zone and settle in.",
+    "retrieval_context": [
+        "Students are encouraged to arrive in New Hampshire a few days before orientation to adjust to the time difference and to get settled into their new living space."
+    ]
+},
+{
+    "question": "What is the nearest international airport to UNH Manchester?",
+    "expected_answer": "Logan International Airport (BOS) in Boston, Massachusetts.",
+    "retrieval_context": [
+        "Logan International Airport (BOS) in Boston, Massachusetts."
+    ]
+},
+{
+    "question": "How can students travel from Logan International Airport to New Hampshire?",
+    "expected_answer": "They can take the Boston Express or Concord Coach bus services, which cost around $25.",
+    "retrieval_context": [
+        "They can take the Boston Express or Concord Coach bus services, which cost around $25."
+    ]
+},
+{
+    "question": "What should students carry in their carry-on bag when traveling?",
+    "expected_answer": "Passport, F-1 visa, I-20 form, SEVIS receipt, admission letter, contact details of OISS, and cash/traveler’s checks.",
+    "retrieval_context": [
+        "Passport, F-1 visa, I-20 form, SEVIS receipt, admission letter, contact details of OISS, and cash/traveler’s checks."
+    ]
+},
+{
+    "question": "What does OISS stand for?",
+    "expected_answer": "Office of International Students & Scholars.",
+    "retrieval_context": [
+        "The Office of International Students and Scholars (OISS)"
+    ]
+},
+{
+    "question": "Where is OISS located?",
+    "expected_answer": "It is located on the UNH Durham campus.",
+    "retrieval_context": [
+        "The Office of International Students and Scholars is located on the UNH Durham campus."
+    ]
+},
+{
+    "question": "Do international students need to check in before orientation?",
+    "expected_answer": "No, the OISS immigration check-in will take place during orientation.",
+    "retrieval_context": [
+        "The OISS immigration check-in will take place during orientation, students are not required to check in at UNH Manchester or with OISS before orientation."
+    ]
+},
+{
+    "question": "What issues does OISS assist with?",
+    "expected_answer": "Immigration advising, including I-20, visa, and U.S. employment questions.",
+    "retrieval_context": [
+        "OISS provides immigration advising and support for international students. The Office of International Students and Scholars is located on the UNH Durham campus. OISS holds monthly office hours at UNH Manchester during the fall and spring semester, office hours and dates are posted on campus and virtually."
+    ]
+},
+{
+    "question": "What immunizations are required for UNH students?",
+    "expected_answer": "MMR, Meningococcal ACWY, Tdap, and Chicken Pox (Varicella).",
+    "retrieval_context": [
+        "Required Immunizations 1. Measles, Mumps, Rubella (MMR): 2 doses at least 28 days apart, initiated after 12 months of age, or immune titer. 2. Meningococcal (ACWY): 1 dose required within 5 years of enrollment; a booster dose required if initial dose administered prior to age 16. 3. Tetanus, Diphtheria, Pertussis (Tdap): within 10 years, after completion of primary series. 4. Chicken Pox (Varicella): two doses of vaccine, separated by four to eight weeks, or immune titer."
+    ]
+},
+{
+    "question": "Do graduate students need a physical exam?",
+    "expected_answer": "No, a physical exam is not required for graduate students.",
+    "retrieval_context": [
+        "Physical Exams are not required for graduate students."
+    ]
+},
+{
+    "question": "What is the tuberculosis (TB) requirement for students?",
+    "expected_answer": "Students must complete TB testing before arrival.",
+    "retrieval_context": [
+        "Tuberculosis Requirement Students must have TB testing done prior to arrival to rule out an active infection of Tuberculosis. Please refer to the Tuberculosis Screening Form for the various acceptable methods of testing and what to do if your results come back positive."
+    ]
+},
+{
+    "question": "Do international students need to buy health insurance?",
+    "expected_answer": "Yes, F-1 students must purchase health insurance through UNH Student Health Benefits Plan (SHBP).",
+    "retrieval_context": [
+        "UNH policy requires all F-1 students to purchase health insurance through UNH."
+    ]
+},
+{
+    "question": "How many credit hours must international graduate students enroll in per semester?",
+    "expected_answer": "A minimum of 9 credit hours.",
+    "retrieval_context": [
+        "International graduate students must maintain their full-time student status by registering for a minimum of 9 credit hours per semester."
+    ]
+},
+{
+    "question": "When are tuition bills posted?",
+    "expected_answer": "Spring tuition bills are posted on August 10th and are due September 1st.",
+    "retrieval_context": [
+        "Spring tuition bills will post August 10th and are due September 1st."
+    ]
+},
+{
+    "question": "What happens if students fail to pay their tuition on time?",
+    "expected_answer": "A late fee of 2% or $100 (whichever is lower) will be charged monthly.",
+    "retrieval_context": [
+        "A late fee will be charged monthly for any unpaid balance. The late fee will be calculated as 2% of billed charges or $100, whichever is lower. Late fees will be billed monthly on the 10th of every month and due on the 1st of the following month."
+    ]
+},
+{
+    "question": "How can i Contact any Departments in UNH?",
+    "expected_answer": "Students can contact any one through this link details, 'https://www.unh.edu/about/contact-us.'",
+    "retrieval_context": [
+        "Students can contact any one through this link details, 'https://www.unh.edu/about/contact-us.'"
+    ]
+},
+{
+    "question": "Does UNH Manchester offer on-campus housing?",
+    "expected_answer": "No, students must rent apartments off-campus.",
+    "retrieval_context": [
+        "No, UNH Manchester does not have on-campus housing. Students typically rent apartments near campus or along bus routes."
+    ]
+},
+{
+    "question": "What should students check before signing a lease?",
+    "expected_answer": "They should check the apartment’s condition, compliance certificate, online reviews, and lease terms.",
+    "retrieval_context": [
+        "They should check the apartment’s condition, compliance certificate, online reviews, and lease terms."
+    ]
+},
+{
+    "question": "What is a security deposit?",
+    "expected_answer": "An amount paid upfront to cover potential property damage or cleaning costs.",
+    "retrieval_context": [
+        "Security deposit costs vary but are generally limited to the cost of the first and last month's rent."
+    ]
+},
+{
+    "question": "What is renters’ insurance?",
+    "expected_answer": "Insurance that protects tenants from financial loss due to damage or theft of personal property.",
+    "retrieval_context": [
+        "Renters Insurance protects tenants living in rentals from financial loss due to damage or destruction of personal property."
+    ]
+},
+{
+    "question": "What are some recommended apartment complexes near UNH Manchester?",
+    "expected_answer": "Colonial Village Apartments, Greenview Apartments, Halstead Countryside, The Lofts at Millwest, and The Residences at Manchester Place.",
+    "retrieval_context": [
+        "Colonial Village Apartments, Greenview Apartments, Halstead Countryside, The Lofts at Millwest, and The Residences at Manchester Place."
+    ]
+},
+{
+    "question": "What is the suggested amount of money students should bring upon arrival?",
+    "expected_answer": "Students should bring around $500 for incidental expenses, with $100 in cash.",
+    "retrieval_context": [
+        "Students should bring around $500 for incidental expenses, with $100 in cash."
+    ]
+},
+{
+    "question": "What is the UNH Student Health Benefits Plan (SHBP)?",
+    "expected_answer": "A mandatory health insurance plan for F-1 students to cover medical expenses in the U.S.You can refer further details through the link https://www.unh.edu/health/",
+    "retrieval_context": [
+        "UNH policy requires all F-1 students to purchase health insurance through UNH."
+    ]
+},
+{
+    "question": "What services does the Technology Help Desk provide?",
+    "expected_answer": "They assist with claiming USNH accounts, email access, and troubleshooting technical issues.",
+    "retrieval_context": [
+        "IT questions (such as claiming your USNH account, email, etc.) are directed to the Technology Help Desk."
+    ]
+},
+{
+    "question": "What is the recommended hardware specification for a laptop at UNH?",
+    "expected_answer": "Intel Core i7 processor, 16GB RAM, 512+ GB SSD, Wi-Fi 6 capability.",
+    "retrieval_context": [
+        "A laptop computer will be needed for the first day of orientation and for the duration of your degree program, a cell phone or a tablet/iPad will work for many situations, but not everything."
+    ]
+},
+{
+    "question": "Are students allowed to work while studying in the U.S.?",
+    "expected_answer": "Yes, but employment opportunities are limited, and students should not expect to support themselves financially.",
+    "retrieval_context": [
+        "Yes, but employment opportunities are limited, and students should not expect to support themselves financially."
+    ]
+},
+{
+    "question": "How can i know the faculty details of UNH ?",
+    "expected_answer": "You can know details of every faculty member in unh for more details refer this link 'https://mobile.unh.edu/UNHMobile/directory/facultystaff.jsp.'",
+    "retrieval_context": [
+        "You can know details of every faculty member in unh for more details refer this link 'https://mobile.unh.edu/UNHMobile/directory/facultystaff.jsp.'"
+    ]
+},
+{
+    "question": "What are the student services Options in UNH?",
+    "expected_answer": "You can refer this link for student services options student services : 'https://manchester.unh.edu/academics/student-services.'",
+    "retrieval_context": [
+        "You can refer this link for student services options student services : 'https://manchester.unh.edu/academics/student-services.'"
+    ]
+},
+{
+    "question": "How can students contact OISS?",
+    "expected_answer": "Students can contact OISS at (603) 826-1288 or via email at oiss@unh.edu.",
+    "retrieval_context": [
+        "Students can contact OISS at (603) 826-1288 or via email at oiss@unh.edu."
+    ]
+},
+{
+    "question": "Does OISS assist with housing and financial aid?",
+    "expected_answer": "No, OISS does not provide housing or financial aid assistance. They focus on immigration and visa matters.",
+    "retrieval_context": [
+        "OISS does not provide housing or financial aid assistance. They focus on immigration and visa matters."
+    ]
+},
+{
+    "question": "Do students need to check in with OISS before orientation?",
+    "expected_answer": "No, the OISS immigration check-in will take place during orientation.",
+    "retrieval_context": [
+        "The OISS immigration check-in will take place during orientation, students are not required to check in at UNH Manchester or with OISS before orientation."
+    ]
+},
+{
+    "question": "Can OISS help students with employment-related visa questions?",
+    "expected_answer": "Yes, OISS provides guidance on work authorization and employment-related visa matters.",
+    "retrieval_context": [
+        "OISS provides immigration advising and support for international students. The Office of International Students and Scholars is located on the UNH Durham campus. OISS holds monthly office hours at UNH Manchester during the fall and spring semester, office hours and dates are posted on campus and virtually."
+    ]
+},
+{
+    "question": "What should students do if they have visa-related questions?",
+    "expected_answer": "All visa-related questions should be directed to OISS, not Admissions or the Graduate School.",
+    "retrieval_context": [
+        "All visa-related questions should be directed to OISS, not Admissions or the Graduate School."
+    ]
+},
+{
+    "question": "When does OISS hold office hours at UNH Manchester?",
+    "expected_answer": "OISS holds monthly office hours at UNH Manchester during the fall and spring semesters.",
+    "retrieval_context": [
+        "OISS holds monthly office hours at UNH Manchester during the fall and spring semester, office hours and dates are posted on campus and virtually."
+    ]
+},
+{
+    "question": "What topics should students NOT ask OISS about?",
+    "expected_answer": "OISS does not assist with course registration, housing, or financial aid matters.",
+    "retrieval_context": [
+        "OISS does not provide housing or financial aid assistance. They focus on immigration and visa matters."
+    ]
+},
+{
+    "question": "What is the tuition payment deadline for Fall 2025?",
+    "expected_answer": "The tuition payment deadline is September 1, 2025.",
+    "retrieval_context": [
+        "Spring tuition bills will post August 10th and are due September 1st."
+    ]
+},
+{
+    "question": "How can students view their tuition bill?",
+    "expected_answer": "Students can view their tuition bill by logging into WebCat and selecting the Billing section. You can refer this link for further details https://manchester.unh.edu/admissions/tuition-costs.",
+    "retrieval_context": [
+        "Students can view their bill on WebCat under the Billing section."
+    ]
+},
+{
+    "question": "How often are late fees charged for unpaid tuition?",
+    "expected_answer": "Late fees are charged on the 10th of every month and due on the 1st of the following month.",
+    "retrieval_context": [
+        "Late fees will be billed monthly on the 10th of every month and due on the 1st of the following month."
+    ]
+},
+{
+    "question": "What happens if a scholarship has not been applied to a student’s tuition bill?",
+    "expected_answer": "Students should pay the tuition bill, deducting the $1,000 scholarship award, before the deadline.",
+    "retrieval_context": [
+        "Students should pay the tuition bill, deducting the $1,000 scholarship award, before the deadline."
+    ]
+},
+{
+    "question": "Does UNH send paper tuition bills through the mail?",
+    "expected_answer": "No, tuition bills are posted online to students' WebCat accounts.",
+    "retrieval_context": [
+        "Tuition bills are posted online to students' WebCat accounts."
+    ]
+},
+{
+    "question": "How can students pay their tuition bill?",
+    "expected_answer": "Students can pay their tuition online through the UNH billing and payment system in WebCat.",
+    "retrieval_context": [
+        "Students can pay their tuition online through the UNH billing and payment system in WebCat."
+    ]
+},
+{
+    "question": "Who should students contact for tuition and billing-related questions?",
+    "expected_answer": "Students should contact Student Accounts at (603) 641-4137 or Student.Accounts@unh.edu.",
+    "retrieval_context": [
+        "Students should contact Student Accounts at (603) 641-4137 or Student.Accounts@unh.edu."
+    ]
+},
+{
+    "question": "What payment options are available for tuition?",
+    "expected_answer": "Students can view billing statements, enroll in payment plans, and make payments through the online system.",
+    "retrieval_context": [
+        "Students can view billing statements, enroll in payment plans, and make payments through the online system."
+    ]
+},
+{
+    "question": "What happens if I arrive late for orientation? Is there a way to catch up on missed sessions?",
+    "expected_answer": "In-person attendance is mandatory. If you anticipate arriving late, contact the relevant department as soon as possible for guidance on how to catch up on missed sessions.",
+    "retrieval_context": [
+        "In-person attendance is required, please plan your travel accordingly arriving in the U.S. shortly before the 18th."
+    ]
+},
+{
+    "question": "Is there a virtual option for orientation if I am unable to attend in person?",
+    "expected_answer": "No, orientation is in-person and mandatory. You must plan your travel accordingly to be present from August 18, 2025.",
+    "retrieval_context": [
+        "In-person attendance is required, please plan your travel accordingly arriving in the U.S. shortly before the 18th."
+    ]
+},
+{
+    "question": "What transportation options are available from Logan Airport to UNH Manchester?",
+    "expected_answer": "The Boston Express Bus (Concord Coach Lines) travels from Logan Airport to New Hampshire regularly. The fare is about $25. From the bus stop, you can take an Uber or Lyft to your final destination.",
+    "retrieval_context": [
+        "They can take the Boston Express or Concord Coach bus services, which cost around $25."
+    ]
+},
+{
+    "question": "Does UNH Manchester provide on-campus housing for international students?",
+    "expected_answer": "No, UNH Manchester does not have on-campus housing. Students typically rent apartments near campus or along bus routes.",
+    "retrieval_context": [
+        "No, UNH Manchester does not have on-campus housing. Students typically rent apartments near campus or along bus routes."
+    ]
+}
 ]
     
 
