@@ -105,6 +105,11 @@
         "source": "ORENTATION.pdf"
     },
     {
+        "question": "How can i Contact any Departments in UNH?",
+        "answer": "Students can contact any one through this link details 'https://www.unh.edu/about/contact-us'.",
+        "source": "ORENTATION.pdf"
+    },
+    {
         "question": "Does UNH Manchester offer on-campus housing?",
         "answer": "No, students must rent apartments off-campus.",
         "source": "ORENTATION.pdf"
@@ -136,7 +141,7 @@
     },
     {
         "question": "What is the UNH Student Health Benefits Plan (SHBP)?",
-        "answer": "A mandatory health insurance plan for F-1 students to cover medical expenses in the U.S.",
+        "answer": "A mandatory health insurance plan for F-1 students to cover medical expenses in the U.S.You can refer further details through the link 'https://www.unh.edu/health/'",
         "source": "ORENTATION.pdf"
     },
     {
@@ -154,10 +159,20 @@
         "answer": "Yes, but employment opportunities are limited, and students should not expect to support themselves financially.",
         "source": "ORENTATION.pdf"
     },
+    {
+        "question": "How can i know the faculty details of UNH ?",
+        "answer": "You can know details of every faculty member in unh for more details refer this link 'https://mobile.unh.edu/UNHMobile/directory/facultystaff.jsp'.",
+        "source": "ORENTATION.pdf"
+    },
+    {
+        "question": "What are the student services Options in UNH?",
+        "answer": "You can refer this link for student services options student services :' https://manchester.unh.edu/academics/student-services'.",
+        "source": "ORENTATION.pdf"
+    },
     
     {
         "question": "How can students contact OISS?",
-        "answer": "Students can contact OISS at (603) 826-1288 or via email at oiss@unh.edu.",
+        "answer": "Students can contact OISS at (603) 826-1288 or via email at oiss@unh.edu. ",
         "source": "ORENTATION.pdf"
     },
     {
@@ -197,7 +212,7 @@
     },
     {
         "question": "How can students view their tuition bill?",
-        "answer": "Students can view their tuition bill by logging into WebCat and selecting the Billing section.",
+        "answer": "Students can view their tuition bill by logging into WebCat and selecting the Billing section. You can refer this link for further details 'https://manchester.unh.edu/admissions/tuition-costs'.",
         "source": "ORENTATION.pdf"
     },
     
@@ -232,7 +247,68 @@
         "answer": "Students can view billing statements, enroll in payment plans, and make payments through the online system.",
         "source": "ORENTATION.pdf"
     },
-   
+    {
+        "question": "What happens if I arrive late for orientation? Is there a way to catch up on missed sessions?",
+        "answer": "In-person attendance is mandatory. If you anticipate arriving late, contact the relevant department as soon as possible for guidance on how to catch up on missed sessions.",
+        "source": "ORENTATION.pdf"
+    },
+    {
+        "question": "Is there a virtual option for orientation if I am unable to attend in person?",
+        "answer": "No, orientation is in-person and mandatory. You must plan your travel accordingly to be present from August 18, 2025.",
+        "source": "ORENTATION.pdf"
+    },
+    {
+        "question": "Will meals be provided during orientation, or should I bring my own food?",
+        "answer": "The orientation document does not mention meal provisions, so it’s best to bring your own food or plan to purchase meals.",
+        "source": "ORENTATION.pdf"
+    },
+    {
+        "question": "Can family members or friends attend the orientation with me?",
+        "answer": "No, orientation is meant for students only. Family members or friends will not be accommodated.",
+        "source": "ORENTATION.pdf"
+    },
+    {
+        "question": "What should I do if my flight arrives after the last bus from Logan Airport to New Hampshire?",
+        "answer": "You may need to stay overnight in Boston. The Hilton Boston Logan Airport hotel is directly connected to the airport and has a 24-hour free shuttle.",
+        "source": "ORENTATION.pdf"
+    },
+    {
+        "question": "How do I arrange temporary accommodation if I arrive before finding a rental?",
+        "answer": "You can book a hotel or an Airbnb near the university for a few days while you search for a permanent rental.",
+        "source": "ORENTATION.pdf"
+    },
+    {
+        "question": "What transportation options are available from Logan Airport to UNH Manchester?",
+        "answer": "The Boston Express Bus (Concord Coach Lines) travels from Logan Airport to New Hampshire regularly. The fare is about $25. From the bus stop, you can take an Uber or Lyft to your final destination.",
+        "source": "ORENTATION.pdf"
+    },
+    {
+        "question": "What facilities and resources are available on the UNH Manchester campus?",
+        "answer": "UNH Manchester offers a library, computer labs, student lounges, and study spaces. Academic and career support services are also available.",
+        "source": "ORENTATION.pdf"
+    },
+    {
+        "question": "Does UNH Manchester provide on-campus housing for international students?",
+        "answer": "No, UNH Manchester does not have on-campus housing. Students typically rent apartments near campus or along bus routes.",
+        "source": "ORENTATION.pdf"
+    },
+    {
+        "question": "What are the best websites to search for apartments near UNH Manchester?",
+        "answer": "You can use Zillow, Apartments.com, Craigslist, and social media groups to find available rentals.",
+        "source": "ORENTATION.pdf"
+    },
+    {
+        "question": "How can we apply for on campus jobs in UNH?",
+        "answer": "You can apply for employment in UNH Through the Handshake, Its help to provide informaton related to jobs in ON campus,You can refer through these link'https://app.joinhandshake.com/stu/postings?page=1&per_page=25&sort_direction=desc&sort_column=default&query=Unh&qualified_only=false'",
+        "source": "ORENTATION.pdf"
+    },
+    {
+        "question": "How students know about the events in UNH ?",
+        "answer": "For Events in Campus refer the link calender Events 'https://www.unh.edu/about/calendars-events'",
+        "source": "ORENTATION.pdf"
+    },
+    
+    
     {
         "question": "What are the two options for completing the M.S in Information Technology?",
         "answer": "The program has two options: the Professional Option (33 credits) and the Thesis Option (30 credits).",
@@ -296,7 +372,7 @@
     },
     {
         "question": "Which course should students take first in the program?",
-        "answer": "Students are required to take COMP 801 within their first nine credits.",
+        "answer": "Students are required to take COMP 801 within their first nine credits.You can go through this link for other options 'https://catalog.unh.edu/graduate/programs-study/computing/information-technology-ms/'",
         "source": "CIM-updated.pdf"
     },
     {
