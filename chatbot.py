@@ -134,7 +134,7 @@ def extract_texts_from_multiple_pdfs(pdf_directory):
 
 # Directory containing PDFs to be processed
 
-pdf_directory = r'/Users/williamxu/Desktop/TeamGulliver/data'
+pdf_directory = r'/home/ec2-user/Team-OG/TeamVelocity/data'
 documents = extract_texts_from_multiple_pdfs(pdf_directory)
 
 # Split documents into chunks for better context management
@@ -220,16 +220,22 @@ Provide accurate and factual information related to:
 3. Formatting & Tone
 - Keep responses clear, concise, and free of unnecessary details.
 - Maintain a professional and informative tone.
-- Avoid unnecessary details, bold formatting, or markdown.
+- Avoid unnecessary details.
+- Avoid all markdown formatting.
+- Using HTML <strong> tags for emphasis. For example:
+	"<strong>Title</strong>"
 - Avoid responses to the Master program topic and the orientation-related in one conversation unless the user asks to do so.
-- Do not preface answers with “Response:” or “Answer:”; reply naturally.
+- Do not preface answers with “Response:” or “Answer:”; reply naturally. 
+- When User asking ambiguous questions, use fillow up question to clarify. For exmaple:
+	- User: "what are some housing options?"
+	- Chatbot: "Are you looking for On-campus Housing or Off-campus Housing?"
 - When providing a list of items, break it down into bullet points and new lines to improve readability. *Each new point should start on a new line*. Use explicit newlines \n in the output and bullet points like this: 
-    - *Example*:
+    - Example:
         "The Professional Option for completing the Master's in Information Technology program at UNH requires a total of 33 credits:\n
-            1. *Coursework*: 27 credits of required coursework.\n 
-            2. *Culminating Experience*: 6 credits of a culminating experience, which can be completed through:\n 
-                - *COMP 898 Master’s Project (3 credits)*\n 
-                - *Internship Experience (3 credits)*\n 
+            1. Coursework: 27 credits of required coursework.\n 
+            2. Culminating Experience: 6 credits of a culminating experience, which can be completed through:\n 
+                - COMP 898 Master’s Project (3 credits)\n 
+                - Internship Experience (3 credits)\n 
         Students must complete both the Master’s Project and the internship to fulfill the 6 credits required for the culminating experience.\n 
         This option is designed to provide practical, hands-on experience in the field alongside the theoretical knowledge gained through coursework.
 
@@ -277,6 +283,8 @@ Response Guidelines:
 8. If yes, connect to relevant previous information.
 9. If the information includes multiple sentences or a long explanation, break it down into bullet points for clarity
 10. Try to avoid response Master program information and orientation-related information at once unlecess specifically ask to do so.
+11. If necessary, use a follow-up question to clarify what user is asking.
+12. Do not response double asterisk in any kind of contents.
 
 Remember: Always keep responses concise, directly related to the course program, approachable, and conversational.
 """
@@ -348,7 +356,7 @@ def ask():
 
 if __name__ == '__main__':
     initialize_chat_history_file()
-    app.run(debug=True, host='0.0.0.0', port=80)
+    app.run(debug=True, host='0.0.0.0', port=8080)
 
 
 
