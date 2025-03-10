@@ -343,7 +343,7 @@ def ask():
 
     # Save the interaction to conversation memory (limit to last 5 interactions)
     conversation_memory_data.append({"user": user_question, "assistant": answer})
-    conversation_memory_data = conversation_memory_data[-5:]  # Keep only the last 5 interactions
+    conversation_memory_data = conversation_memory_data[-15:]  # Keep only the last 15 interactions
     save_conversation_memory(conversation_memory_data)
 
     # Save the interaction to chat history
