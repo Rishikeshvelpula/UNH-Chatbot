@@ -496,15 +496,33 @@ Date: 02/19/2025
             displayWelcomeMessage();
         });
 
-        // Add messages with HTML content
-        function addHTMLMessage(htmlContent, isUser) {
+        // Add messages (text-based)
+        function addMessage(content, isUser) {
             const messageDiv = document.createElement('div');
             messageDiv.classList.add('message', isUser ? 'user-message' : 'assistant-message');
 
             const messageContent = document.createElement('div');
             messageContent.classList.add('message-content');
-            messageContent.innerHTML = htmlContent; // Allow HTML content
-            messageDiv.appendChild(messageContent);
+
+            const textSpan = document.createElement('span');
+            //textSpan.textContent = content;
+            //textSpan.innerHTML = isUser ? content : content.replace(/\n/g, "<br>").replace(/\*\*(.*?)\*\*/g, "<strong>$1</strong>");
+            //messageContent.appendChild(textSpan);
+            //let formattedContent = content
+                // First, replace markdown-style links: [text](url)
+            let formattedContent = content.replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g, '<a href="$2" target="_blank">$1</a>');
+
+                // Then, replace standalone URLs that are not part of markdown links
+            formattedContent = formattedContent.replace(/(?<!href=")(https?:\/\/[^\s)<]+)/g, '<a href="$1" target="_blank">$1</a>');
+
+                // Handle **bold** formatting
+            formattedContent = formattedContent.replace(/\*\*(.*?)\*\*/g, "<strong>$1</strong>");
+
+                // Convert newlines to <br>
+            formattedContent = formattedContent.replace(/\n/g, "<br>");
+
+            textSpan.innerHTML = isUser ? content : formattedContent;
+            messageContent.appendChild(textSpan);
 
             if (isUser) {
                 addEditIcon(messageDiv);
