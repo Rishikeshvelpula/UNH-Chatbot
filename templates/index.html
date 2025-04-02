@@ -496,65 +496,103 @@ Date: 02/19/2025
             displayWelcomeMessage();
         });
 
-        // Add messages (text-based)
         function addMessage(content, isUser) {
-            const messageDiv = document.createElement('div');
-            messageDiv.classList.add('message', isUser ? 'user-message' : 'assistant-message');
+        const messageDiv = document.createElement('div');
+        messageDiv.classList.add('message', isUser ? 'user-message' : 'assistant-message');
 
-            const messageContent = document.createElement('div');
-            messageContent.classList.add('message-content');
+        const messageContent = document.createElement('div');
+        messageContent.classList.add('message-content');
 
-            const textSpan = document.createElement('span');
-            //textSpan.textContent = content;
-            //textSpan.innerHTML = isUser ? content : content.replace(/\n/g, "<br>").replace(/\*\*(.*?)\*\*/g, "<strong>$1</strong>");
-            //messageContent.appendChild(textSpan);
-            //let formattedContent = content
-                // First, replace markdown-style links: [text](url)
-            let formattedContent = content.replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g, '<a href="$2" target="_blank">$1</a>');
+        const textSpan = document.createElement('span');
 
-                // Then, replace standalone URLs that are not part of markdown links
-            formattedContent = formattedContent.replace(/(?<!href=")(https?:\/\/[^\s)<]+)/g, '<a href="$1" target="_blank">$1</a>');
+        // First, replace markdown-style links: [text](url)
+        let formattedContent = content.replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g, '<a href="$2" target="_blank">$1</a>');
 
-                // Handle **bold** formatting
-            formattedContent = formattedContent.replace(/\*\*(.*?)\*\*/g, "<strong>$1</strong>");
+        // Then, replace standalone URLs that are not part of markdown links
+        formattedContent = formattedContent.replace(/(?<!href=")(https?:\/\/[^\s)<]+)/g, '<a href="$1" target="_blank">$1</a>');
 
-                // Convert newlines to <br>
-            formattedContent = formattedContent.replace(/\n/g, "<br>");
+        // Handle **bold** formatting
+        formattedContent = formattedContent.replace(/\*\*(.*?)\*\*/g, "<strong>$1</strong>");
 
-            textSpan.innerHTML = isUser ? content : formattedContent;
-            messageContent.appendChild(textSpan);
+        // Convert newlines to <br>
+        formattedContent = formattedContent.replace(/\n/g, "<br>");
 
-            if (isUser) {
-                addEditIcon(messageDiv);
-            }
+        // Hyperlink emails that follow <string>.<string>@unh.edu pattern
+        formattedContent = formattedContent.replace(/([a-zA-Z0-9._%+-]+(?:\.[a-zA-Z0-9._%+-]+)+@unh\.edu)/g, '<a href="mailto:$1">$1</a>');
 
-            chatHistory.appendChild(messageDiv);
-            chatHistory.scrollTop = chatHistory.scrollHeight;
+        // Set the innerHTML of textSpan
+        textSpan.innerHTML = formattedContent;  // Use formatted content with links
+
+        messageContent.appendChild(textSpan);
+
+        // Ensure all links open in a new tab (excluding mailto links)
+        messageContent.querySelectorAll('a[href^="http"]').forEach(link => {
+            link.setAttribute('target', '_blank');
+            link.setAttribute('rel', 'noopener noreferrer');
+        });
+
+        // Ensure mailto links are handled
+        messageContent.querySelectorAll('a[href^="mailto:"]').forEach(link => {
+            link.setAttribute('target', '_self');  // Open mailto links in the default email client
+        });
+
+        if (isUser) {
+            addEditIcon(messageDiv);
         }
 
-        // Add messages (text-based)
-        function addMessage(content, isUser) {
-            const messageDiv = document.createElement('div');
-            messageDiv.classList.add('message', isUser ? 'user-message' : 'assistant-message');
+        chatHistory.appendChild(messageDiv);
+        chatHistory.scrollTop = chatHistory.scrollHeight;
+    }
 
-            const messageContent = document.createElement('div');
-            messageContent.classList.add('message-content');
+    function addMessage(content, isUser) {
+        const messageDiv = document.createElement('div');
+        messageDiv.classList.add('message', isUser ? 'user-message' : 'assistant-message');
 
-            const textSpan = document.createElement('span');
-            //textSpan.textContent = content;
-            textSpan.innerHTML = isUser ? content : content.replace(/\n/g, "<br>").replace(/\*\*(.*?)\*\*/g, "<strong>$1</strong>");
-            messageContent.appendChild(textSpan);
+        const messageContent = document.createElement('div');
+        messageContent.classList.add('message-content');
 
-            if (isUser) {
-                addEditIcon(messageDiv);
-            }
+        const textSpan = document.createElement('span');
 
-            messageDiv.appendChild(messageContent);
+        // Replace markdown-style links: [text](url)
+        let formattedContent = content.replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g, '<a href="$2" target="_blank">$1</a>');
 
+        // Replace standalone URLs that are not part of markdown links
+        formattedContent = formattedContent.replace(/(?<!href=")(https?:\/\/[^\s)<]+)/g, '<a href="$1" target="_blank">$1</a>');
 
-            chatHistory.appendChild(messageDiv);
-            chatHistory.scrollTop = chatHistory.scrollHeight;
+        // Handle **bold** formatting
+        formattedContent = formattedContent.replace(/\*\*(.*?)\*\*/g, "<strong>$1</strong>");
+
+        // Convert newlines to <br>
+        formattedContent = formattedContent.replace(/\n/g, "<br>");
+
+        // Hyperlink emails that follow <string>.<string>@unh.edu pattern
+        formattedContent = formattedContent.replace(/([a-zA-Z0-9._%+-]+(?:\.[a-zA-Z0-9._%+-]+)+@unh\.edu)/g, '<a href="mailto:$1">$1</a>');
+
+        // Set the innerHTML of textSpan
+        textSpan.innerHTML = isUser ? content : formattedContent;
+        messageContent.appendChild(textSpan);
+
+        // Ensure all links open in a new tab (excluding mailto links)
+        messageContent.querySelectorAll('a[href^="http"]').forEach(link => {
+            link.setAttribute('target', '_blank');
+            link.setAttribute('rel', 'noopener noreferrer');
+        });
+
+        // Ensure mailto links are handled
+        messageContent.querySelectorAll('a[href^="mailto:"]').forEach(link => {
+            link.setAttribute('target', '_self');  // Open mailto links in the default email client
+        });
+
+        if (isUser) {
+            addEditIcon(messageDiv);
         }
+
+        messageDiv.appendChild(messageContent);
+
+        chatHistory.appendChild(messageDiv);
+        chatHistory.scrollTop = chatHistory.scrollHeight;
+    }
+
 
         function addEditIcon(messageDiv) {
             // Ensure the message container has relative positioning
