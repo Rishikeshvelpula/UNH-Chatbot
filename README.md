@@ -1,5 +1,80 @@
-# Spring2025-Team-Velocity
-This chatbot is designed to assist students at the University of New Hampshire (UNH) with the new catalog of M.S. Cybersecurity Engineering and M.S. Information Technology. It dynamically retrieves information from PDF documents using Retrieval-Augmented Generation (RAG) techniques and provides conversational, context-aware responses. The chatbot integrates **Flask**, **LangChain**, **Chroma**, and **OpenAI's GPT-4 Turbo**.
+# Spring2025-Team-Velocity 
+
+# UNHM Advising Chatbot for Orientation and Course Catalog (M.S IT and Cybersecurity)
+
+## OverView
+This chatbot is specifically designed to assist students at the University of New Hampshire (UNH) by dynamically retrieving information related to the new M.S. Cybersecurity Engineering and M.S. Information Technology catalog and Orientation details for international Students. It leverages Retrieval-Augmented Generation (RAG) techniques and integrates Flask, LangChain, and OpenAI's GPT-4 Turbo to provide context-aware, conversational responses based on content extracted from PDF documents.
+
+## Technology Stack 
+- **Python 3.8+**
+- **HTML**
+- **LangChain**
+- **Chroma**
+- **OpenAI GPT-4 Turbo**
+- **pdfplumber**
+
+## System Architecture
+- **Web Interface**: Allows user interaction with the chatbot through a browser.
+
+- **Flask Server (chatbot.py)**: Backend server managing requests, responses, and user interactions.
+
+- **Static Assets & HTML Templates**: Provide the visual presentation and static content of the chatbot interface.
+
+- **Query Processing (LangChain)**: Handles query validation, caching, and retrieval logic.
+
+- **Chroma Database (db/chroma.sqlite3)**: Stores text embeddings from PDFs for semantic similarity retrieval.
+
+- **PDF Parsing (pdfplumber)**: Extracts textual content from PDF documents in the data/ folder.
+
+- **OpenAI GPT-4 Turbo**: Generates conversational and contextually accurate responses based on retrieved data.
+
+- **Caching & Memory (chat_history.json, conversation_memory.json)**: Stores recent interactions and responses to enhance conversational continuity and performance.
+
+## Project Directory
+<pre>
+PROJECT_CHATBOT
+├── .vscode/
+|   ├── settings.json
+├── Spring2025-Team-Velocity/
+│   ├── __pycache__/
+│   ├── automated_testing/
+│   │   ├── evaluation_results.json
+│   │   ├── README.md
+│   │   ├── test_rag.py
+│   │   └── updated_test_cases.json
+│   ├── data/
+│   │   ├── CIM-updated.pdf
+│   │   ├── Information-updated.pdf
+│   │   ├── information.pdf
+│   │   └── ORIENTATION.pdf
+│   ├── db/
+│   │   ├── d2d33a5a-c270-4d41-ba08-597d.../
+│   │   └── chroma.sqlite3
+│   ├── static/
+│   │   ├── architecture.png
+│   │   ├── logo1.jpeg
+│   │   └── logo3.png
+│   ├── templates/
+│   │   └── index.html
+│   ├── testing/
+│   │   ├── automated_testing.py
+│   │   ├── test_data.json
+│   │   └── test_results.json
+│   ├── venv/
+│   │   ├── Include/
+│   │   ├── Lib/
+│   │   ├── Scripts/
+│   │   ├── share/
+│   │   └── pyvenv.cfg
+│   ├── chat_history.json
+│   ├── chatbot.py
+│   ├── conversation_memory.json
+│   ├── README.md
+│   ├── requirements.txt
+│   └── test_chatbot.py
+</pre>
+
+
 
 ## Simple Setup Instructions
 1. Clone the repository:
