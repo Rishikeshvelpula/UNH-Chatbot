@@ -1,0 +1,10 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.zip
+*.tar.gz
+.env
+.DS_Store
+Thumbs.db
